@@ -16,28 +16,12 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=Asia/Shanghai:20261201T165500
-DTEND;TZID=Asia/Shanghai:20261201T165500
-LOCATION:德国
-SUMMARY:📊 德国 11月 SPGI制造业PMI终值
-DESCRIPTION:📊 财经数据\n区域: 德国\n重要性: ★★★\n前值: 55 | 预测: 55 | 公布: 55.1
-UID:fx678-20261201-5f360c6c
-CATEGORIES:财经数据
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-BEGIN:VALARM
-TRIGGER;RELATED=START:-PT15M
-ACTION:AUDIO
-ATTACH;VALUE=URI:Basso
-DESCRIPTION:📊 德国 11月 SPGI制造业PMI终值
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=Asia/Shanghai:20261202T210000
 DTEND;TZID=Asia/Shanghai:20261202T210000
 LOCATION:德国
 SUMMARY:📊 德国 11月 未季调CPI读数初值
 DESCRIPTION:📊 财经数据\n区域: 德国\n前值: 126.4 | 预测: - | 公布: -
-UID:fx678-20261202-567d5abd
+UID:fx678-20261202-0305c5db
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -53,7 +37,7 @@ DTEND;TZID=Asia/Shanghai:20261203T165500
 LOCATION:德国
 SUMMARY:📊 德国 11月 SPGI服务业PMI终值
 DESCRIPTION:📊 财经数据\n区域: 德国\n前值: 54 | 预测: 54 | 公布: -\n-- 德国 11月 SPGI综合PMI终值: 前值: 55 | 预测: 55 | 公布: -
-UID:fx678-20261203-39e97f80
+UID:fx678-20261203-5b221346
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -69,7 +53,7 @@ DTEND;TZID=Asia/Shanghai:20261204T163000
 LOCATION:德国
 SUMMARY:📊 德国 11月 SPGI建筑业PMI
 DESCRIPTION:📊 财经数据\n区域: 德国\n前值: 41.6 | 预测: - | 公布: -
-UID:fx678-20261204-79d80aad
+UID:fx678-20261204-567478ce
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -85,7 +69,7 @@ DTEND;TZID=Asia/Shanghai:20261207T150000
 LOCATION:德国
 SUMMARY:📊 德国 10月 工业订单月率 (%)
 DESCRIPTION:📊 财经数据\n区域: 德国\n前值: 4.4 | 预测: - | 公布: -\n-- 德国 10月 工作日调整后制造业订单年率 (%): 前值: 3.3 | 预测: - | 公布: -\n-- 德国 10月 季调后制造业订单月率 (%): 前值: 4.4 | 预测: - | 公布: -\n-- 德国 10月 制造业产出当前价格年率-季调后 (%): 前值: 7.3 | 预测: - | 公布: -\n-- 德国 10月 季调后消费品指数-制造业分项: 前值: 123.3 | 预测: - | 公布: -
-UID:fx678-20261207-14010fca
+UID:fx678-20261207-41b0f46b
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -101,7 +85,7 @@ DTEND;TZID=Asia/Shanghai:20261208T150000
 LOCATION:德国
 SUMMARY:📊 德国 10月 季调后工业产出月率 (%)
 DESCRIPTION:📊 财经数据\n区域: 德国\n重要性: ★★★\n前值: 0.7 | 预测: - | 公布: -\n-- 德国 10月 工作日调整后工业产出年率 (%) ★★★: 前值: 0.4 | 预测: - | 公布: -
-UID:fx678-20261208-64eb4da3
+UID:fx678-20261208-368b79dd
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -117,7 +101,7 @@ DTEND;TZID=Asia/Shanghai:20261209T150000
 LOCATION:德国
 SUMMARY:📊 德国 10月 季调后出口月率 (%)
 DESCRIPTION:📊 财经数据\n区域: 德国\n重要性: ★★★\n前值: 2 | 预测: - | 公布: -\n-- 德国 10月 季调后进口月率 (%): 前值: 4.2 | 预测: - | 公布: -\n-- 德国 10月 未季调贸易帐 (亿欧元): 前值: 174 | 预测: - | 公布: -\n-- 德国 10月 季调后贸易帐 (亿欧元): 前值: 156 | 预测: - | 公布: -
-UID:fx678-20261209-06f2bc75
+UID:fx678-20261209-54bcc0a3
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -125,6 +109,22 @@ TRIGGER;RELATED=START:-PT15M
 ACTION:AUDIO
 ATTACH;VALUE=URI:Basso
 DESCRIPTION:📊 德国 10月 季调后出口月率 (%)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Shanghai:20261210T150000
+DTEND;TZID=Asia/Shanghai:20261210T150000
+LOCATION:德国
+SUMMARY:📊 德国 11月 CPI年率终值 (%)
+DESCRIPTION:📊 财经数据\n区域: 德国\n重要性: ★★★\n前值:  | 预测: - | 公布: -\n-- 德国 11月 CPI月率终值 (%): 前值:  | 预测: - | 公布: -\n-- 德国 11月 调和CPI月率终值 (%): 前值:  | 预测: - | 公布: -\n-- 德国 11月 调和CPI年率终值 (%): 前值:  | 预测: - | 公布: -\n-- 德国 11月 未季调CPI读数终值: 前值:  | 预测: - | 公布: -
+UID:fx678-20261210-1aa45920
+CATEGORIES:财经数据
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT15M
+ACTION:AUDIO
+ATTACH;VALUE=URI:Basso
+DESCRIPTION:📊 德国 11月 CPI年率终值 (%)
 END:VALARM
 END:VEVENT
 END:VCALENDAR
