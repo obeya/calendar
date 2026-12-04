@@ -16,44 +16,12 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=Asia/Shanghai:20261203T094500
-DTEND;TZID=Asia/Shanghai:20261203T094500
-LOCATION:中国
-SUMMARY:📊 中国 11月 RatingDog服务业PMI
-DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 50.8 | 预测: 50.5 | 公布: 51.4
-UID:fx678-20261203-64fd3260
-CATEGORIES:财经数据
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-BEGIN:VALARM
-TRIGGER;RELATED=START:-PT15M
-ACTION:AUDIO
-ATTACH;VALUE=URI:Basso
-DESCRIPTION:📊 中国 11月 RatingDog服务业PMI
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Asia/Shanghai:20261203T094500
-DTEND;TZID=Asia/Shanghai:20261203T094500
-LOCATION:中国
-SUMMARY:📊 中国 11月 RatingDog综合PMI
-DESCRIPTION:📊 财经数据\n区域: 中国\n前值: 52 | 预测: - | 公布: 52.3
-UID:fx678-20261203-56ffcdb8
-CATEGORIES:财经数据
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-BEGIN:VALARM
-TRIGGER;RELATED=START:-PT15M
-ACTION:AUDIO
-ATTACH;VALUE=URI:Basso
-DESCRIPTION:📊 中国 11月 RatingDog综合PMI
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=Asia/Shanghai:20261207T160000
 DTEND;TZID=Asia/Shanghai:20261207T160000
 LOCATION:中国
 SUMMARY:📊 中国 11月 外汇储备 (亿美元)
-DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 34051.8 | 预测: - | 公布: -\n-- 中国 11月 黄金储备量 (万盎司) ★★★: 前值: 7830 | 预测: - | 公布: -\n-- 中国 11月 黄金储备-美元计价 (亿美元): 前值: 3064 | 预测: - | 公布: -
-UID:fx678-20261207-1f0c5cdf
+DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 34051.8 | 预测: 33900 | 公布: -\n-- 中国 11月 黄金储备量 (万盎司) ★★★: 前值: 7830 | 预测: - | 公布: -\n-- 中国 11月 黄金储备-美元计价 (亿美元): 前值: 3064 | 预测: - | 公布: -
+UID:fx678-20261207-41fc0b1c
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -68,8 +36,8 @@ DTSTART;TZID=Asia/Shanghai:20261208T103000
 DTEND;TZID=Asia/Shanghai:20261208T103000
 LOCATION:中国
 SUMMARY:📊 中国 11月 贸易帐-美元计价 (亿美元) (1208当天不定时)
-DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 2870 | 预测: 1290 | 公布: -\n-- 中国 11月 出口年率-美元计价 (%) (1208当天不定时) ★★★: 前值: 35.2 | 预测: 31 | 公布: -\n-- 中国 11月 进口年率-美元计价 (%) (1208当天不定时) ★★★: 前值: 41.6 | 预测: 40.8 | 公布: -\n-- 中国 11月 进口总额-美元计价 (亿美元): 前值: 3070.5 | 预测: - | 公布: -\n-- 中国 11月 出口总额-美元计价 (亿美元): 前值: 4123.3 | 预测: - | 公布: -
-UID:fx678-20261208-5ad6b8d5
+DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 2870 | 预测: 1219 | 公布: -\n-- 中国 11月 出口年率-美元计价 (%) (1208当天不定时) ★★★: 前值: 35.2 | 预测: 30 | 公布: -\n-- 中国 11月 进口年率-美元计价 (%) (1208当天不定时) ★★★: 前值: 41.6 | 预测: 40 | 公布: -\n-- 中国 11月 进口总额-美元计价 (亿美元): 前值: 3070.5 | 预测: - | 公布: -\n-- 中国 11月 出口总额-美元计价 (亿美元): 前值: 4123.3 | 预测: - | 公布: -
+UID:fx678-20261208-24ec661a
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -85,7 +53,7 @@ DTEND;TZID=Asia/Shanghai:20261208T103000
 LOCATION:中国
 SUMMARY:📊 中国 11月 贸易帐-人民币计价 (亿元) (1208当天不定时)
 DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 7127.8 | 预测: - | 公布: -\n-- 中国 11月 出口年率-人民币计价 (%) (1208当天不定时) ★★★: 前值: 28.7 | 预测: - | 公布: -\n-- 中国 11月 进口年率-人民币计价 (%) (1208当天不定时) ★★★: 前值: 34.7 | 预测: - | 公布: -\n-- 中国 11月 进口总额-人民币计价 (亿元): 前值: 20777.7 | 预测: - | 公布: -\n-- 中国 11月 出口总额-人民币计价 (亿元): 前值: 27905.5 | 预测: - | 公布: -
-UID:fx678-20261208-6bb9c77f
+UID:fx678-20261208-5208d005
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -101,7 +69,7 @@ DTEND;TZID=Asia/Shanghai:20261208T110000
 LOCATION:中国
 SUMMARY:📊 中国 11月 原油进口量-能源 (万吨)
 DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 4193.8 | 预测: - | 公布: -\n-- 中国 11月 成品油出口量-精炼石油产品-能源 (万吨): 前值: 518 | 预测: - | 公布: -\n-- 中国 11月 成品油进口量-精炼石油产品-能源 (万吨) ★★★: 前值: 315.1 | 预测: - | 公布: -\n-- 中国 11月 天然气进口-能源 (万吨): 前值: 1001.3 | 预测: - | 公布: -
-UID:fx678-20261208-233c8553
+UID:fx678-20261208-2b7deb1d
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -117,7 +85,7 @@ DTEND;TZID=Asia/Shanghai:20261208T110000
 LOCATION:中国
 SUMMARY:📊 中国 11月 液化天然气进口量-能源 (万吨)
 DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 553 | 预测: - | 公布: -\n-- 中国 11月 柴油出口量-能源 (万吨): 前值: 140 | 预测: - | 公布: -\n-- 中国 11月 管道天然气进口量-能源 (万吨) ★★★: 前值: 448 | 预测: - | 公布: -
-UID:fx678-20261208-5a808277
+UID:fx678-20261208-3c0640c3
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -133,7 +101,7 @@ DTEND;TZID=Asia/Shanghai:20261209T093000
 LOCATION:中国
 SUMMARY:📊 中国 11月 PPI年率 (%)
 DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 5.7 | 预测: 5.2 | 公布: -
-UID:fx678-20261209-75aa99af
+UID:fx678-20261209-1f10454a
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -149,7 +117,7 @@ DTEND;TZID=Asia/Shanghai:20261209T093000
 LOCATION:中国
 SUMMARY:📊 中国 11月 CPI年率 (%)
 DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 0.7 | 预测: 0.6 | 公布: -\n-- 中国 11月 CPI月率 (%): 前值: 0 | 预测: -0.2 | 公布: -
-UID:fx678-20261209-0bd849d6
+UID:fx678-20261209-16df0166
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -165,7 +133,7 @@ DTEND;TZID=Asia/Shanghai:20261209T093000
 LOCATION:中国
 SUMMARY:📊 中国 11月 PPI月率 (%)
 DESCRIPTION:📊 财经数据\n区域: 中国\n前值: 0.7 | 预测: - | 公布: -
-UID:fx678-20261209-75f280b5
+UID:fx678-20261209-551dfb60
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -181,7 +149,7 @@ DTEND;TZID=Asia/Shanghai:20261210T160000
 LOCATION:中国
 SUMMARY:📊 中国 11月 M2货币供应年率 (%)
 DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 7.1 | 预测: 7.1 | 公布: -\n-- 中国 11月 M0货币供应年率 (%): 前值: 10.7 | 预测: - | 公布: -\n-- 中国 11月 M1货币供应年率 (%): 前值: 4.4 | 预测: - | 公布: -
-UID:fx678-20261210-4aebee50
+UID:fx678-20261210-533b6fcb
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -197,7 +165,7 @@ DTEND;TZID=Asia/Shanghai:20261210T160000
 LOCATION:中国
 SUMMARY:📊 中国 11月 人民币各项贷款余额年率 (%)
 DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 4.7 | 预测: 4.6 | 公布: -\n-- 中国 11月 社会融资规模-年初至今 (亿元) ★★★: 前值: 286100 | 预测: - | 公布: -\n-- 中国 11月 新增人民币贷款-年初至今 (亿元) ★★★: 前值: 114200 | 预测: - | 公布: -
-UID:fx678-20261210-44695a07
+UID:fx678-20261210-26d6eb79
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
