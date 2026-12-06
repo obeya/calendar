@@ -21,7 +21,7 @@ DTEND;TZID=Asia/Shanghai:20261208T211500
 LOCATION:美国
 SUMMARY:📊 美国 截至11月21日当周 ADP就业周度发布变动 (万人)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 2.1 | 预测: - | 公布: -
-UID:fx678-20261208-5f1586ca
+UID:fx678-20261208-360f226b
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -37,7 +37,7 @@ DTEND;TZID=Asia/Shanghai:20261210T030000
 LOCATION:美国
 SUMMARY:📊 美国 12月 联邦基金利率目标上限 (%)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 4 | 预测: 4.25 | 公布: -\n-- 美国 12月 联邦基金利率目标下限 (%) ★★★: 前值: 3.75 | 预测: 4 | 公布: -
-UID:fx678-20261210-34b54bb8
+UID:fx678-20261210-44a69cb3
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -53,7 +53,7 @@ DTEND;TZID=Asia/Shanghai:20261210T213000
 LOCATION:美国
 SUMMARY:📊 美国 11月 CPI年率未季调 (%)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 3.7 | 预测: 3.8 | 公布: -\n-- 美国 10月 核心CPI年率未季调 (%) ★★★: 前值: 2.6 | 预测: 2.9 | 公布: -\n-- 美国 11月 能源CPI年率-未季调 (%) ★★★: 前值: 20.4 | 预测: - | 公布: -
-UID:fx678-20261210-341b91d5
+UID:fx678-20261210-06dc0307
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -69,7 +69,7 @@ DTEND;TZID=Asia/Shanghai:20261210T213000
 LOCATION:美国
 SUMMARY:📊 美国 截至12月5日当周 初请失业金人数 (万)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 18.1 | 预测: - | 公布: -\n-- 美国 截至11月29日当周 续请失业金人数 (万) ★★★: 前值: 173 | 预测: - | 公布: -
-UID:fx678-20261210-31920dd5
+UID:fx678-20261210-658a35a2
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
