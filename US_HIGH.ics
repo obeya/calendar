@@ -21,7 +21,7 @@ DTEND;TZID=Asia/Shanghai:20261208T211500
 LOCATION:美国
 SUMMARY:📊 美国 截至11月21日当周 ADP就业周度发布变动 (万人)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 2.1 | 预测: - | 公布: -
-UID:fx678-20261208-360f226b
+UID:fx678-20261208-34adf4d4
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -36,8 +36,8 @@ DTSTART;TZID=Asia/Shanghai:20261208T213000
 DTEND;TZID=Asia/Shanghai:20261208T213000
 LOCATION:美国
 SUMMARY:📊 美国 10月 贸易帐 (亿美元)
-DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: -1050 | 预测: -1190 | 公布: -
-UID:fx678-20261208-7e4cff99
+DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: -1050 | 预测: -1193 | 公布: -
+UID:fx678-20261208-7bfdac55
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -53,7 +53,7 @@ DTEND;TZID=Asia/Shanghai:20261209T010000
 LOCATION:美国
 SUMMARY:📊 美国 12月 EIA月报展望-当年美国原油产量 (万桶/日)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 1386 | 预测: - | 公布: -\n-- 美国 12月 EIA月报预估-当年布伦特原油价格 (美元/桶) ★★★: 前值: 97.44 | 预测: - | 公布: -\n-- 美国 12月 EIA月报预估-当年WTI原油价格 (美元/桶) ★★★: 前值: 88.29 | 预测: - | 公布: -
-UID:fx678-20261209-49a66081
+UID:fx678-20261209-0f001d20
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -69,7 +69,7 @@ DTEND;TZID=Asia/Shanghai:20261209T020000
 LOCATION:美国
 SUMMARY:📊 美国 12月8日 10年期国债竞拍-总金额 (亿美元)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 420 | 预测: - | 公布: -\n-- 美国 12月8日 10年期国债竞拍-中标利率 (%) ★★★: 前值: 5.02 | 预测: - | 公布: -
-UID:fx678-20261209-69154c70
+UID:fx678-20261209-61497237
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -85,7 +85,7 @@ DTEND;TZID=Asia/Shanghai:20261209T020000
 LOCATION:美国
 SUMMARY:📊 美国 12月8日 10年期国债竞拍-高收益率 (%)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 5.02 | 预测: - | 公布: -
-UID:fx678-20261209-619cfeb1
+UID:fx678-20261209-30f4a9a2
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -101,7 +101,7 @@ DTEND;TZID=Asia/Shanghai:20261209T053000
 LOCATION:美国
 SUMMARY:📊 美国 截至12月4日当周 API原油库存变动 (万桶)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: -119.1 | 预测: - | 公布: -\n-- 美国 截至12月4日当周 API汽油库存变动 (万桶) ★★★: 前值: 290.8 | 预测: - | 公布: -
-UID:fx678-20261209-6977b07a
+UID:fx678-20261209-75a3ce63
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -116,8 +116,8 @@ DTSTART;TZID=Asia/Shanghai:20261209T230000
 DTEND;TZID=Asia/Shanghai:20261209T230000
 LOCATION:美国
 SUMMARY:📊 美国 11月 成屋销售年化总数 (万户)
-DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 375 | 预测: 370 | 公布: -
-UID:fx678-20261209-4c953f05
+DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 375 | 预测: 365 | 公布: -
+UID:fx678-20261209-13fcd8da
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -132,8 +132,8 @@ DTSTART;TZID=Asia/Shanghai:20261209T230000
 DTEND;TZID=Asia/Shanghai:20261209T230000
 LOCATION:美国
 SUMMARY:📊 美国 10月 批发库存月率终值 (%)
-DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 0.9 | 预测: - | 公布: -
-UID:fx678-20261209-499727d9
+DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 0.9 | 预测: 0.9 | 公布: -
+UID:fx678-20261209-50b3289b
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -149,7 +149,7 @@ DTEND;TZID=Asia/Shanghai:20261209T233000
 LOCATION:美国
 SUMMARY:📊 美国 截至12月4日当周 EIA原油库存变动 (万桶)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 328.8 | 预测: - | 公布: -\n-- 美国 截至12月4日当周 EIA汽油库存变动 (万桶) ★★★: 前值: 113.8 | 预测: - | 公布: -\n-- 美国 截至12月4日当周 EIA精炼油库存变动 (万桶) ★★★: 前值: 119.3 | 预测: - | 公布: -\n-- 美国 截至12月4日当周 EIA俄克拉荷马州-库欣原油库存 (万桶) ★★★: 前值: -59 | 预测: - | 公布: -\n-- 美国 截至12月4日当周 EIA每周原油进口变动 (万桶) ★★★: 前值: -99.9 | 预测: - | 公布: -
-UID:fx678-20261209-65b67be1
+UID:fx678-20261209-38593d18
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -165,7 +165,7 @@ DTEND;TZID=Asia/Shanghai:20261210T030000
 LOCATION:美国
 SUMMARY:📊 美国 12月 联邦基金利率目标上限 (%)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 4 | 预测: 4.25 | 公布: -\n-- 美国 12月 联邦基金利率目标下限 (%) ★★★: 前值: 3.75 | 预测: 4 | 公布: -
-UID:fx678-20261210-44a69cb3
+UID:fx678-20261210-52836c1e
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -180,8 +180,8 @@ DTSTART;TZID=Asia/Shanghai:20261210T213000
 DTEND;TZID=Asia/Shanghai:20261210T213000
 LOCATION:美国
 SUMMARY:📊 美国 11月 CPI年率未季调 (%)
-DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 3.7 | 预测: 3.8 | 公布: -\n-- 美国 10月 核心CPI年率未季调 (%) ★★★: 前值: 2.6 | 预测: 2.9 | 公布: -\n-- 美国 11月 能源CPI年率-未季调 (%) ★★★: 前值: 20.4 | 预测: - | 公布: -
-UID:fx678-20261210-06dc0307
+DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 3.7 | 预测: 3.7 | 公布: -\n-- 美国 10月 核心CPI年率未季调 (%) ★★★: 前值: 2.6 | 预测: 2.9 | 公布: -\n-- 美国 11月 能源CPI年率-未季调 (%) ★★★: 前值: 20.4 | 预测: - | 公布: -
+UID:fx678-20261210-5de88e92
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -196,8 +196,8 @@ DTSTART;TZID=Asia/Shanghai:20261210T213000
 DTEND;TZID=Asia/Shanghai:20261210T213000
 LOCATION:美国
 SUMMARY:📊 美国 截至12月5日当周 初请失业金人数 (万)
-DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 18.1 | 预测: - | 公布: -\n-- 美国 截至11月29日当周 续请失业金人数 (万) ★★★: 前值: 173 | 预测: - | 公布: -
-UID:fx678-20261210-658a35a2
+DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 18.1 | 预测: 19 | 公布: -\n-- 美国 截至11月29日当周 续请失业金人数 (万) ★★★: 前值: 173 | 预测: 172.5 | 公布: -
+UID:fx678-20261210-2f642196
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -213,7 +213,7 @@ DTEND;TZID=Asia/Shanghai:20261211T053000
 LOCATION:美国
 SUMMARY:📊 美国 截至12月9日 美联储资产负债表 (万亿美元)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 6.79 | 预测: - | 公布: -
-UID:fx678-20261211-26c7c15c
+UID:fx678-20261211-14336860
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -228,8 +228,8 @@ DTSTART;TZID=Asia/Shanghai:20261212T020000
 DTEND;TZID=Asia/Shanghai:20261212T020000
 LOCATION:美国
 SUMMARY:📊 美国 截至12月11日当周 全美钻井总数 (口)
-DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值:  | 预测: - | 公布: -\n-- 美国 截至12月11日当周 石油钻井总数 (口) ★★★: 前值:  | 预测: - | 公布: -
-UID:fx678-20261212-6749bb3d
+DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 607 | 预测: - | 公布: -\n-- 美国 截至12月11日当周 石油钻井总数 (口) ★★★: 前值: 470 | 预测: - | 公布: -
+UID:fx678-20261212-32dcef2b
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -237,6 +237,70 @@ TRIGGER;RELATED=START:-PT15M
 ACTION:AUDIO
 ATTACH;VALUE=URI:Basso
 DESCRIPTION:📊 美国 截至12月11日当周 全美钻井总数 (口)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Shanghai:20261215T000000
+DTEND;TZID=Asia/Shanghai:20261215T000000
+LOCATION:美国
+SUMMARY:📊 美国 11月 纽约联储1年通胀预期 (%)
+DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 3.9 | 预测: - | 公布: -\n-- 美国 11月 纽约联储3年通胀预期 (%) ★★★: 前值: 3.3 | 预测: - | 公布: -\n-- 美国 11月 纽约联储1年黄金涨幅预期 (%) ★★★: 前值: 5.1 | 预测: - | 公布: -
+UID:fx678-20261215-7c3e546e
+CATEGORIES:财经数据
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT15M
+ACTION:AUDIO
+ATTACH;VALUE=URI:Basso
+DESCRIPTION:📊 美国 11月 纽约联储1年通胀预期 (%)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Shanghai:20261215T211500
+DTEND;TZID=Asia/Shanghai:20261215T211500
+LOCATION:美国
+SUMMARY:📊 美国 截至11月28日当周 ADP就业周度发布变动 (万人)
+DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值:  | 预测: - | 公布: -
+UID:fx678-20261215-41944d3e
+CATEGORIES:财经数据
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT15M
+ACTION:AUDIO
+ATTACH;VALUE=URI:Basso
+DESCRIPTION:📊 美国 截至11月28日当周 ADP就业周度发布变动 (万人)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Shanghai:20261215T213000
+DTEND;TZID=Asia/Shanghai:20261215T213000
+LOCATION:美国
+SUMMARY:📊 美国 12月 纽约联储制造业指数
+DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 7.8 | 预测: - | 公布: -\n-- 美国 12月 纽约联储制造业未来6个月预期指数 ★★★: 前值: 28.9 | 预测: - | 公布: -
+UID:fx678-20261215-02c43ed1
+CATEGORIES:财经数据
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT15M
+ACTION:AUDIO
+ATTACH;VALUE=URI:Basso
+DESCRIPTION:📊 美国 12月 纽约联储制造业指数
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Shanghai:20261215T213000
+DTEND;TZID=Asia/Shanghai:20261215T213000
+LOCATION:美国
+SUMMARY:📊 美国 11月 PPI年率 (%)
+DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 6.5 | 预测: - | 公布: -\n-- 美国 11月 核心PPI年率 (%) ★★★: 前值: 5 | 预测: - | 公布: -
+UID:fx678-20261215-0add5086
+CATEGORIES:财经数据
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT15M
+ACTION:AUDIO
+ATTACH;VALUE=URI:Basso
+DESCRIPTION:📊 美国 11月 PPI年率 (%)
 END:VALARM
 END:VEVENT
 END:VCALENDAR
