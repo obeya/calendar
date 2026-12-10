@@ -16,60 +16,12 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=Asia/Shanghai:20261209T093000
-DTEND;TZID=Asia/Shanghai:20261209T093000
-LOCATION:中国
-SUMMARY:📊 中国 11月 PPI年率 (%)
-DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 5.7 | 预测: 5.2 | 公布: 5.3
-UID:fx678-20261209-4ccce8a7
-CATEGORIES:财经数据
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-BEGIN:VALARM
-TRIGGER;RELATED=START:-PT15M
-ACTION:AUDIO
-ATTACH;VALUE=URI:Basso
-DESCRIPTION:📊 中国 11月 PPI年率 (%)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Asia/Shanghai:20261209T093000
-DTEND;TZID=Asia/Shanghai:20261209T093000
-LOCATION:中国
-SUMMARY:📊 中国 11月 CPI年率 (%)
-DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 0.7 | 预测: 0.6 | 公布: 0.6\n-- 中国 11月 CPI月率 (%): 前值: 0 | 预测: -0.2 | 公布: -0.2
-UID:fx678-20261209-098d98a6
-CATEGORIES:财经数据
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-BEGIN:VALARM
-TRIGGER;RELATED=START:-PT15M
-ACTION:AUDIO
-ATTACH;VALUE=URI:Basso
-DESCRIPTION:📊 中国 11月 CPI年率 (%)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Asia/Shanghai:20261209T093000
-DTEND;TZID=Asia/Shanghai:20261209T093000
-LOCATION:中国
-SUMMARY:📊 中国 11月 PPI月率 (%)
-DESCRIPTION:📊 财经数据\n区域: 中国\n前值: 0.7 | 预测: - | 公布: -0.3
-UID:fx678-20261209-61750b48
-CATEGORIES:财经数据
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-BEGIN:VALARM
-TRIGGER;RELATED=START:-PT15M
-ACTION:AUDIO
-ATTACH;VALUE=URI:Basso
-DESCRIPTION:📊 中国 11月 PPI月率 (%)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Asia/Shanghai:20261210T160000
-DTEND;TZID=Asia/Shanghai:20261210T160000
+DTSTART;TZID=Asia/Shanghai:20261211T160000
+DTEND;TZID=Asia/Shanghai:20261211T160000
 LOCATION:中国
 SUMMARY:📊 中国 11月 M2货币供应年率 (%)
 DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 7.1 | 预测: 7.1 | 公布: -\n-- 中国 11月 M0货币供应年率 (%): 前值: 10.7 | 预测: - | 公布: -\n-- 中国 11月 M1货币供应年率 (%): 前值: 4.4 | 预测: - | 公布: -
-UID:fx678-20261210-243efa93
+UID:fx678-20261211-21c24fc9
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -80,12 +32,12 @@ DESCRIPTION:📊 中国 11月 M2货币供应年率 (%)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=Asia/Shanghai:20261210T160000
-DTEND;TZID=Asia/Shanghai:20261210T160000
+DTSTART;TZID=Asia/Shanghai:20261211T160000
+DTEND;TZID=Asia/Shanghai:20261211T160000
 LOCATION:中国
 SUMMARY:📊 中国 11月 人民币各项贷款余额年率 (%)
-DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 4.7 | 预测: 4.6 | 公布: -\n-- 中国 11月 社会融资规模-年初至今 (亿元) ★★★: 前值: 286100 | 预测: - | 公布: -\n-- 中国 11月 新增人民币贷款-年初至今 (亿元) ★★★: 前值: 114200 | 预测: - | 公布: -
-UID:fx678-20261210-3a819048
+DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 4.7 | 预测: 4.6 | 公布: -\n-- 中国 11月 社会融资规模-年初至今 (亿元) ★★★: 前值: 286100 | 预测: 305000 | 公布: -\n-- 中国 11月 新增人民币贷款-年初至今 (亿元) ★★★: 前值: 114200 | 预测: 116200 | 公布: -
+UID:fx678-20261211-6b323af3
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -96,35 +48,19 @@ DESCRIPTION:📊 中国 11月 人民币各项贷款余额年率 (%)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=Asia/Shanghai:20261215T085800
-DTEND;TZID=Asia/Shanghai:20261215T085800
+DTSTART;TZID=Asia/Shanghai:20261214T114000
+DTEND;TZID=Asia/Shanghai:20261214T114000
 LOCATION:中国
-SUMMARY:📊 中国 11月 实际外商直接投资年率CNY-年初至今 (%) (1215-1222几点不定)
-DESCRIPTION:📊 财经数据\n区域: 中国\n前值: -2.4 | 预测: - | 公布: -
-UID:fx678-20261215-6a2c9581
+SUMMARY:📊 中国 11月 全社会用电量年率-每月 (%) (14-20日不定时)
+DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 1.6 | 预测: - | 公布: -\n-- 中国 11月 全社会用电量-每月 (亿千瓦时) (14-20日不定时) ★★★: 前值: 8709 | 预测: - | 公布: -
+UID:fx678-20261214-6771f10b
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
 TRIGGER;RELATED=START:-PT15M
 ACTION:AUDIO
 ATTACH;VALUE=URI:Basso
-DESCRIPTION:📊 中国 11月 实际外商直接投资年率CNY-年初至今 (%) (1215-1222几点不定)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Asia/Shanghai:20261215T092000
-DTEND;TZID=Asia/Shanghai:20261215T092000
-LOCATION:中国
-SUMMARY:📊 中国 12月15日 中期借贷便利MLF操作规模 (亿元)
-DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值:  | 预测: - | 公布: -\n-- 中国 12月15日 中期借贷便利MLF中标利率 (%) ★★★: 前值:  | 预测: - | 公布: -
-UID:fx678-20261215-7c1b02e4
-CATEGORIES:财经数据
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-BEGIN:VALARM
-TRIGGER;RELATED=START:-PT15M
-ACTION:AUDIO
-ATTACH;VALUE=URI:Basso
-DESCRIPTION:📊 中国 12月15日 中期借贷便利MLF操作规模 (亿元)
+DESCRIPTION:📊 中国 11月 全社会用电量年率-每月 (%) (14-20日不定时)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -133,7 +69,7 @@ DTEND;TZID=Asia/Shanghai:20261215T100000
 LOCATION:中国
 SUMMARY:📊 中国 11月 城镇固定资产投资年率-年初至今 (%)
 DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: -8.1 | 预测: -8.3 | 公布: -\n-- 中国 11月 城镇固定资产投资月率 (%): 前值: -2.93 | 预测: - | 公布: -
-UID:fx678-20261215-18add700
+UID:fx678-20261215-7faa4e6a
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -148,8 +84,8 @@ DTSTART;TZID=Asia/Shanghai:20261215T100000
 DTEND;TZID=Asia/Shanghai:20261215T100000
 LOCATION:中国
 SUMMARY:📊 中国 11月 规模以上工业增加值年率-年初至今 (%)
-DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 5.3 | 预测: - | 公布: -\n-- 中国 11月 规模以上工业增加值年率-单月 (%) ★★★: 前值: 4.8 | 预测: 5 | 公布: -\n-- 中国 11月 规模以上工业增加值月率-单月 (%): 前值: 0.21 | 预测: - | 公布: -
-UID:fx678-20261215-33d92fb4
+DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 5.3 | 预测: - | 公布: -\n-- 中国 11月 规模以上工业增加值年率-单月 (%) ★★★: 前值: 4.8 | 预测: 4.9 | 公布: -\n-- 中国 11月 规模以上工业增加值月率-单月 (%): 前值: 0.21 | 预测: - | 公布: -
+UID:fx678-20261215-14d66952
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -165,7 +101,7 @@ DTEND;TZID=Asia/Shanghai:20261215T100000
 LOCATION:中国
 SUMMARY:📊 中国 11月 社会消费品零售总额年率 (%)
 DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 0.4 | 预测: 0.7 | 公布: -\n-- 中国 11月 社会消费品零售总额年率-年初至今 (%) ★★★: 前值: 1 | 预测: - | 公布: -\n-- 中国 11月 社会消费品零售总额月率 (%) ★★★: 前值: 0.02 | 预测: - | 公布: -
-UID:fx678-20261215-24429520
+UID:fx678-20261215-01fc0b76
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -181,7 +117,7 @@ DTEND;TZID=Asia/Shanghai:20261215T100000
 LOCATION:中国
 SUMMARY:📊 中国 11月 城镇调查失业率 (%)
 DESCRIPTION:📊 财经数据\n区域: 中国\n前值: 5.1 | 预测: - | 公布: -
-UID:fx678-20261215-17b7a3a3
+UID:fx678-20261215-38256989
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -197,7 +133,7 @@ DTEND;TZID=Asia/Shanghai:20261215T142600
 LOCATION:中国
 SUMMARY:📊 中国 11月 商业银行结售汇-银行代客 (亿元人民币) （不定时）
 DESCRIPTION:📊 财经数据\n区域: 中国\n前值: 4382 | 预测: - | 公布: -
-UID:fx678-20261215-6b8e1c4d
+UID:fx678-20261215-38b54d71
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -208,19 +144,19 @@ DESCRIPTION:📊 中国 11月 商业银行结售汇-银行代客 (亿元人民�
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=Asia/Shanghai:20261216T114000
-DTEND;TZID=Asia/Shanghai:20261216T114000
+DTSTART;TZID=Asia/Shanghai:20261215T150000
+DTEND;TZID=Asia/Shanghai:20261215T150000
 LOCATION:中国
-SUMMARY:📊 中国 11月 全社会用电量年率-每月 (%) (15-20日不定时)
-DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 1.6 | 预测: - | 公布: -\n-- 中国 11月 全社会用电量-每月 (亿千瓦时) (15-20日不定时) ★★★: 前值: 8709 | 预测: - | 公布: -
-UID:fx678-20261216-7fea18f9
+SUMMARY:📊 中国 11月 实际外商直接投资年率CNY-年初至今 (%) (1215-1222几点不定)
+DESCRIPTION:📊 财经数据\n区域: 中国\n前值: -2.4 | 预测: - | 公布: -
+UID:fx678-20261215-39141ceb
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
 TRIGGER;RELATED=START:-PT15M
 ACTION:AUDIO
 ATTACH;VALUE=URI:Basso
-DESCRIPTION:📊 中国 11月 全社会用电量年率-每月 (%) (15-20日不定时)
+DESCRIPTION:📊 中国 11月 实际外商直接投资年率CNY-年初至今 (%) (1215-1222几点不定)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -229,7 +165,7 @@ DTEND;TZID=Asia/Shanghai:20261217T110000
 LOCATION:中国
 SUMMARY:📊 中国 11月 液化天然气进口量-能源 (万吨)
 DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 553 | 预测: - | 公布: -\n-- 中国 11月 柴油出口量-能源 (万吨): 前值: 140 | 预测: - | 公布: -\n-- 中国 11月 管道天然气进口量-能源 (万吨) ★★★: 前值: 448 | 预测: - | 公布: -
-UID:fx678-20261217-2e14d95b
+UID:fx678-20261217-43e42437
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -237,6 +173,22 @@ TRIGGER;RELATED=START:-PT15M
 ACTION:AUDIO
 ATTACH;VALUE=URI:Basso
 DESCRIPTION:📊 中国 11月 液化天然气进口量-能源 (万吨)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Shanghai:20261218T110800
+DTEND;TZID=Asia/Shanghai:20261218T110800
+LOCATION:中国
+SUMMARY:📊 中国 1-11月 全国发电装机容量-年初至今 (万千瓦) (1221-1228不定时)
+DESCRIPTION:📊 财经数据\n区域: 中国\n前值: 416093 | 预测: - | 公布: -\n-- 中国 1-11月 全国发电装机容量年率-年初至今 (%): 前值: 10.9 | 预测: - | 公布: -\n-- 中国 1-11月 发电装机容量之水核风太阳能-年初至今 (万千瓦): 前值: 256091 | 预测: - | 公布: -
+UID:fx678-20261218-24c0f671
+CATEGORIES:财经数据
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT15M
+ACTION:AUDIO
+ATTACH;VALUE=URI:Basso
+DESCRIPTION:📊 中国 1-11月 全国发电装机容量-年初至今 (万千瓦) (1221-1228不定时)
 END:VALARM
 END:VEVENT
 END:VCALENDAR

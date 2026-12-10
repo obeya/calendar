@@ -16,28 +16,12 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=Asia/Shanghai:20261209T150000
-DTEND;TZID=Asia/Shanghai:20261209T150000
-LOCATION:德国
-SUMMARY:📊 德国 10月 季调后出口月率 (%)
-DESCRIPTION:📊 财经数据\n区域: 德国\n重要性: ★★★\n前值: 2 | 预测: -0.1 | 公布: -2.1\n-- 德国 10月 季调后进口月率 (%): 前值: 4.2 | 预测: -0.4 | 公布: 0.4\n-- 德国 10月 未季调贸易帐 (亿欧元): 前值: 174 | 预测: - | 公布: 122\n-- 德国 10月 季调后贸易帐 (亿欧元): 前值: 156 | 预测: 164 | 公布: 119
-UID:fx678-20261209-55d38472
-CATEGORIES:财经数据
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-BEGIN:VALARM
-TRIGGER;RELATED=START:-PT15M
-ACTION:AUDIO
-ATTACH;VALUE=URI:Basso
-DESCRIPTION:📊 德国 10月 季调后出口月率 (%)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=Asia/Shanghai:20261210T150000
 DTEND;TZID=Asia/Shanghai:20261210T150000
 LOCATION:德国
 SUMMARY:📊 德国 11月 CPI年率终值 (%)
-DESCRIPTION:📊 财经数据\n区域: 德国\n重要性: ★★★\n前值: 2.6 | 预测: - | 公布: -\n-- 德国 11月 CPI月率终值 (%): 前值: -0.5 | 预测: - | 公布: -\n-- 德国 11月 调和CPI月率终值 (%): 前值: -0.6 | 预测: - | 公布: -\n-- 德国 11月 调和CPI年率终值 (%): 前值: 2.7 | 预测: - | 公布: -
-UID:fx678-20261210-7448aa92
+DESCRIPTION:📊 财经数据\n区域: 德国\n重要性: ★★★\n前值: 2.6 | 预测: 2.6 | 公布: 2.6\n-- 德国 11月 CPI月率终值 (%): 前值: -0.5 | 预测: -0.5 | 公布: -0.5\n-- 德国 11月 调和CPI月率终值 (%): 前值: -0.6 | 预测: -0.6 | 公布: -0.6\n-- 德国 11月 调和CPI年率终值 (%): 前值: 2.7 | 预测: 2.7 | 公布: 2.7\n-- 德国 11月 未季调CPI读数终值: 前值: 126.4 | 预测: - | 公布: 125.9
+UID:fx678-20261210-70fda1cf
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -53,7 +37,7 @@ DTEND;TZID=Asia/Shanghai:20261211T210000
 LOCATION:德国
 SUMMARY:📊 德国 10月 未季调经常帐 (亿欧元)
 DESCRIPTION:📊 财经数据\n区域: 德国\n前值: 187 | 预测: - | 公布: -
-UID:fx678-20261211-6f9ff1a7
+UID:fx678-20261211-74ab5745
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -69,7 +53,7 @@ DTEND;TZID=Asia/Shanghai:20261215T150000
 LOCATION:德国
 SUMMARY:📊 德国 11月 批发物价指数年率 (%)
 DESCRIPTION:📊 财经数据\n区域: 德国\n前值: 8.8 | 预测: - | 公布: -\n-- 德国 11月 批发物价指数月率 (%): 前值: 0.4 | 预测: - | 公布: -
-UID:fx678-20261215-0b349db6
+UID:fx678-20261215-776010ca
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -85,7 +69,7 @@ DTEND;TZID=Asia/Shanghai:20261215T180000
 LOCATION:德国
 SUMMARY:📊 德国 12月 ZEW经济景气指数
 DESCRIPTION:📊 财经数据\n区域: 德国\n重要性: ★★★\n前值: 35.6 | 预测: - | 公布: -\n-- 德国 12月 ZEW经济现况指数: 前值: -33.2 | 预测: - | 公布: -
-UID:fx678-20261215-1c53ae35
+UID:fx678-20261215-5371dd43
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -101,7 +85,7 @@ DTEND;TZID=Asia/Shanghai:20261216T163000
 LOCATION:德国
 SUMMARY:📊 德国 12月 SPGI制造业PMI初值
 DESCRIPTION:📊 财经数据\n区域: 德国\n重要性: ★★★\n前值: 55.1 | 预测: - | 公布: -
-UID:fx678-20261216-56642e40
+UID:fx678-20261216-5ed1a3db
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -117,7 +101,7 @@ DTEND;TZID=Asia/Shanghai:20261216T163000
 LOCATION:德国
 SUMMARY:📊 德国 12月 SPGI服务业PMI初值
 DESCRIPTION:📊 财经数据\n区域: 德国\n前值: 55.1 | 预测: - | 公布: -\n-- 德国 12月 SPGI综合PMI初值: 前值: 55.9 | 预测: - | 公布: -
-UID:fx678-20261216-320abfec
+UID:fx678-20261216-7be7fa3a
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -133,7 +117,7 @@ DTEND;TZID=Asia/Shanghai:20261217T170000
 LOCATION:德国
 SUMMARY:📊 德国 12月 IFO商业景气指数
 DESCRIPTION:📊 财经数据\n区域: 德国\n重要性: ★★★\n前值: 90.6 | 预测: - | 公布: -\n-- 德国 12月 IFO商业现况指数: 前值: 89.4 | 预测: - | 公布: -\n-- 德国 12月 IFO商业预期指数: 前值: 91.6 | 预测: - | 公布: -
-UID:fx678-20261217-7d2c7a2c
+UID:fx678-20261217-50ea5d08
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -141,6 +125,38 @@ TRIGGER;RELATED=START:-PT15M
 ACTION:AUDIO
 ATTACH;VALUE=URI:Basso
 DESCRIPTION:📊 德国 12月 IFO商业景气指数
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Shanghai:20261218T150000
+DTEND;TZID=Asia/Shanghai:20261218T150000
+LOCATION:德国
+SUMMARY:📊 德国 1月 Gfk消费者信心指数
+DESCRIPTION:📊 财经数据\n区域: 德国\n重要性: ★★★\n前值: -30.2 | 预测: - | 公布: -
+UID:fx678-20261218-0e50bae0
+CATEGORIES:财经数据
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT15M
+ACTION:AUDIO
+ATTACH;VALUE=URI:Basso
+DESCRIPTION:📊 德国 1月 Gfk消费者信心指数
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Shanghai:20261218T150000
+DTEND;TZID=Asia/Shanghai:20261218T150000
+LOCATION:德国
+SUMMARY:📊 德国 11月 PPI年率 (%)
+DESCRIPTION:📊 财经数据\n区域: 德国\n前值: 8.1 | 预测: - | 公布: -\n-- 德国 11月 PPI月率 (%): 前值: 1.4 | 预测: - | 公布: -
+UID:fx678-20261218-3ef20dbb
+CATEGORIES:财经数据
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT15M
+ACTION:AUDIO
+ATTACH;VALUE=URI:Basso
+DESCRIPTION:📊 德国 11月 PPI年率 (%)
 END:VALARM
 END:VEVENT
 END:VCALENDAR
