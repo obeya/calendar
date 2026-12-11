@@ -16,44 +16,12 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=Asia/Shanghai:20261211T160000
-DTEND;TZID=Asia/Shanghai:20261211T160000
-LOCATION:中国
-SUMMARY:📊 中国 11月 M2货币供应年率 (%)
-DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 7.1 | 预测: 7.1 | 公布: -
-UID:fx678-20261211-21c24fc9
-CATEGORIES:财经数据
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-BEGIN:VALARM
-TRIGGER;RELATED=START:-PT15M
-ACTION:AUDIO
-ATTACH;VALUE=URI:Basso
-DESCRIPTION:📊 中国 11月 M2货币供应年率 (%)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Asia/Shanghai:20261211T160000
-DTEND;TZID=Asia/Shanghai:20261211T160000
-LOCATION:中国
-SUMMARY:📊 中国 11月 人民币各项贷款余额年率 (%)
-DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 4.7 | 预测: 4.6 | 公布: -\n-- 中国 11月 社会融资规模-年初至今 (亿元) ★★★: 前值: 286100 | 预测: 305000 | 公布: -\n-- 中国 11月 新增人民币贷款-年初至今 (亿元) ★★★: 前值: 114200 | 预测: 116200 | 公布: -
-UID:fx678-20261211-6b323af3
-CATEGORIES:财经数据
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-BEGIN:VALARM
-TRIGGER;RELATED=START:-PT15M
-ACTION:AUDIO
-ATTACH;VALUE=URI:Basso
-DESCRIPTION:📊 中国 11月 人民币各项贷款余额年率 (%)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=Asia/Shanghai:20261214T114000
 DTEND;TZID=Asia/Shanghai:20261214T114000
 LOCATION:中国
 SUMMARY:📊 中国 11月 全社会用电量年率-每月 (%) (14-20日不定时)
 DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 1.6 | 预测: - | 公布: -\n-- 中国 11月 全社会用电量-每月 (亿千瓦时) (14-20日不定时) ★★★: 前值: 8709 | 预测: - | 公布: -
-UID:fx678-20261214-6771f10b
+UID:fx678-20261214-61c9a080
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -64,12 +32,44 @@ DESCRIPTION:📊 中国 11月 全社会用电量年率-每月 (%) (14-20日不�
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=Asia/Shanghai:20261214T160000
+DTEND;TZID=Asia/Shanghai:20261214T160000
+LOCATION:中国
+SUMMARY:📊 中国 11月 M2货币供应年率 (%)
+DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 7.1 | 预测: 7.1 | 公布: -
+UID:fx678-20261214-036cddb9
+CATEGORIES:财经数据
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT15M
+ACTION:AUDIO
+ATTACH;VALUE=URI:Basso
+DESCRIPTION:📊 中国 11月 M2货币供应年率 (%)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Shanghai:20261214T160000
+DTEND;TZID=Asia/Shanghai:20261214T160000
+LOCATION:中国
+SUMMARY:📊 中国 11月 人民币各项贷款余额年率 (%)
+DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 4.7 | 预测: 4.6 | 公布: -\n-- 中国 11月 社会融资规模-年初至今 (亿元) ★★★: 前值: 286100 | 预测: 305000 | 公布: -\n-- 中国 11月 新增人民币贷款-年初至今 (亿元) ★★★: 前值: 114200 | 预测: 116200 | 公布: -
+UID:fx678-20261214-4be568e5
+CATEGORIES:财经数据
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT15M
+ACTION:AUDIO
+ATTACH;VALUE=URI:Basso
+DESCRIPTION:📊 中国 11月 人民币各项贷款余额年率 (%)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=Asia/Shanghai:20261215T100000
 DTEND;TZID=Asia/Shanghai:20261215T100000
 LOCATION:中国
 SUMMARY:📊 中国 11月 城镇固定资产投资年率-年初至今 (%)
 DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: -8.1 | 预测: -8.3 | 公布: -
-UID:fx678-20261215-7faa4e6a
+UID:fx678-20261215-4b616cbe
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -84,8 +84,8 @@ DTSTART;TZID=Asia/Shanghai:20261215T100000
 DTEND;TZID=Asia/Shanghai:20261215T100000
 LOCATION:中国
 SUMMARY:📊 中国 11月 规模以上工业增加值年率-年初至今 (%)
-DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 5.3 | 预测: - | 公布: -\n-- 中国 11月 规模以上工业增加值年率-单月 (%) ★★★: 前值: 4.8 | 预测: 4.9 | 公布: -
-UID:fx678-20261215-14d66952
+DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 5.3 | 预测: - | 公布: -\n-- 中国 11月 规模以上工业增加值年率-单月 (%) ★★★: 前值: 4.8 | 预测: 5 | 公布: -
+UID:fx678-20261215-2cde2b7a
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -101,7 +101,7 @@ DTEND;TZID=Asia/Shanghai:20261215T100000
 LOCATION:中国
 SUMMARY:📊 中国 11月 社会消费品零售总额年率 (%)
 DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 0.4 | 预测: 0.7 | 公布: -\n-- 中国 11月 社会消费品零售总额年率-年初至今 (%) ★★★: 前值: 1 | 预测: - | 公布: -\n-- 中国 11月 社会消费品零售总额月率 (%) ★★★: 前值: 0.02 | 预测: - | 公布: -
-UID:fx678-20261215-01fc0b76
+UID:fx678-20261215-59151468
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -117,7 +117,7 @@ DTEND;TZID=Asia/Shanghai:20261217T110000
 LOCATION:中国
 SUMMARY:📊 中国 11月 液化天然气进口量-能源 (万吨)
 DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 553 | 预测: - | 公布: -\n-- 中国 11月 管道天然气进口量-能源 (万吨) ★★★: 前值: 448 | 预测: - | 公布: -
-UID:fx678-20261217-43e42437
+UID:fx678-20261217-7bd39510
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
