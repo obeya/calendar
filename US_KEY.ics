@@ -21,7 +21,7 @@ DTEND;TZID=Asia/Shanghai:20261215T211500
 LOCATION:美国
 SUMMARY:📊 美国 截至11月28日当周 ADP就业周度发布变动 (万人)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 0.9 | 预测: - | 公布: -
-UID:fx678-20261215-0d140a1a
+UID:fx678-20261215-219e7fe8
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -37,7 +37,7 @@ DTEND;TZID=Asia/Shanghai:20261216T213000
 LOCATION:美国
 SUMMARY:📊 美国 11月 零售销售月率 (%)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 0.2 | 预测: 0 | 公布: -\n-- 美国 11月 核心零售销售月率 (%) ★★★: 前值: 0.6 | 预测: -0.1 | 公布: -\n-- 美国 11月 零售销售年率 (%) ★★★: 前值: 6.82 | 预测: - | 公布: -\n-- 美国 11月 关联GDP的零售额控制组月率-季调后 (%) ★★★: 前值: 0.6 | 预测: 0.4 | 公布: -
-UID:fx678-20261216-14a95ffa
+UID:fx678-20261216-6d501fae
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -53,7 +53,7 @@ DTEND;TZID=Asia/Shanghai:20261217T213000
 LOCATION:美国
 SUMMARY:📊 美国 截至12月12日当周 初请失业金人数 (万)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 19.3 | 预测: 19.1 | 公布: -\n-- 美国 截至12月5日当周 续请失业金人数 (万) ★★★: 前值: 166.1 | 预测: - | 公布: -
-UID:fx678-20261217-6702e021
+UID:fx678-20261217-58e6083a
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
