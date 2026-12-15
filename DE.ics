@@ -20,8 +20,8 @@ DTSTART;TZID=Asia/Shanghai:20261215T150000
 DTEND;TZID=Asia/Shanghai:20261215T150000
 LOCATION:德国
 SUMMARY:📊 德国 11月 批发物价指数年率 (%)
-DESCRIPTION:📊 财经数据\n区域: 德国\n前值: 8.8 | 预测: - | 公布: -\n-- 德国 11月 批发物价指数月率 (%): 前值: 0.4 | 预测: - | 公布: -
-UID:fx678-20261215-16c6cc0e
+DESCRIPTION:📊 财经数据\n区域: 德国\n前值: 8.8 | 预测: - | 公布: 8\n-- 德国 11月 批发物价指数月率 (%): 前值: 0.4 | 预测: - | 公布: -0.4
+UID:fx678-20261215-70b581ef
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -36,8 +36,8 @@ DTSTART;TZID=Asia/Shanghai:20261215T180000
 DTEND;TZID=Asia/Shanghai:20261215T180000
 LOCATION:德国
 SUMMARY:📊 德国 12月 ZEW经济景气指数
-DESCRIPTION:📊 财经数据\n区域: 德国\n重要性: ★★★\n前值: 35.6 | 预测: 31 | 公布: -\n-- 德国 12月 ZEW经济现况指数: 前值: -33.2 | 预测: -35.5 | 公布: -
-UID:fx678-20261215-3fc98555
+DESCRIPTION:📊 财经数据\n区域: 德国\n重要性: ★★★\n前值: 35.6 | 预测: 30.8 | 公布: 24\n-- 德国 12月 ZEW经济现况指数: 前值: -33.2 | 预测: -36 | 公布: -38.1
+UID:fx678-20261215-7d294ccb
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -52,8 +52,8 @@ DTSTART;TZID=Asia/Shanghai:20261216T163000
 DTEND;TZID=Asia/Shanghai:20261216T163000
 LOCATION:德国
 SUMMARY:📊 德国 12月 SPGI制造业PMI初值
-DESCRIPTION:📊 财经数据\n区域: 德国\n重要性: ★★★\n前值: 55.1 | 预测: 54.8 | 公布: -
-UID:fx678-20261216-7314bf87
+DESCRIPTION:📊 财经数据\n区域: 德国\n重要性: ★★★\n前值: 55.1 | 预测: 54.6 | 公布: -
+UID:fx678-20261216-706b5b67
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -68,8 +68,8 @@ DTSTART;TZID=Asia/Shanghai:20261216T163000
 DTEND;TZID=Asia/Shanghai:20261216T163000
 LOCATION:德国
 SUMMARY:📊 德国 12月 SPGI服务业PMI初值
-DESCRIPTION:📊 财经数据\n区域: 德国\n前值: 55.1 | 预测: 54.5 | 公布: -\n-- 德国 12月 SPGI综合PMI初值: 前值: 55.9 | 预测: 55.3 | 公布: -
-UID:fx678-20261216-343d4c29
+DESCRIPTION:📊 财经数据\n区域: 德国\n前值: 55.1 | 预测: 54.5 | 公布: -\n-- 德国 12月 SPGI综合PMI初值: 前值: 55.9 | 预测: 55.4 | 公布: -
+UID:fx678-20261216-0d6a538e
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -84,8 +84,8 @@ DTSTART;TZID=Asia/Shanghai:20261217T170000
 DTEND;TZID=Asia/Shanghai:20261217T170000
 LOCATION:德国
 SUMMARY:📊 德国 12月 IFO商业景气指数
-DESCRIPTION:📊 财经数据\n区域: 德国\n重要性: ★★★\n前值: 90.6 | 预测: 90.7 | 公布: -\n-- 德国 12月 IFO商业现况指数: 前值: 89.4 | 预测: 89.4 | 公布: -\n-- 德国 12月 IFO商业预期指数: 前值: 91.6 | 预测: 92 | 公布: -
-UID:fx678-20261217-4ad353e1
+DESCRIPTION:📊 财经数据\n区域: 德国\n重要性: ★★★\n前值: 90.6 | 预测: 90.7 | 公布: -\n-- 德国 12月 IFO商业现况指数: 前值: 89.4 | 预测: 89.3 | 公布: -\n-- 德国 12月 IFO商业预期指数: 前值: 91.6 | 预测: 92 | 公布: -
+UID:fx678-20261217-6731cbfd
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -100,8 +100,8 @@ DTSTART;TZID=Asia/Shanghai:20261218T150000
 DTEND;TZID=Asia/Shanghai:20261218T150000
 LOCATION:德国
 SUMMARY:📊 德国 1月 Gfk消费者信心指数
-DESCRIPTION:📊 财经数据\n区域: 德国\n重要性: ★★★\n前值: -30.2 | 预测: -29.3 | 公布: -
-UID:fx678-20261218-65ce64c4
+DESCRIPTION:📊 财经数据\n区域: 德国\n重要性: ★★★\n前值: -30.2 | 预测: -29.6 | 公布: -
+UID:fx678-20261218-188172e0
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -116,8 +116,8 @@ DTSTART;TZID=Asia/Shanghai:20261218T150000
 DTEND;TZID=Asia/Shanghai:20261218T150000
 LOCATION:德国
 SUMMARY:📊 德国 11月 PPI年率 (%)
-DESCRIPTION:📊 财经数据\n区域: 德国\n前值: 8.1 | 预测: 8.1 | 公布: -\n-- 德国 11月 PPI月率 (%): 前值: 1.4 | 预测: -0.1 | 公布: -
-UID:fx678-20261218-205fef26
+DESCRIPTION:📊 财经数据\n区域: 德国\n前值: 8.1 | 预测: 8 | 公布: -\n-- 德国 11月 PPI月率 (%): 前值: 1.4 | 预测: -0.2 | 公布: -
+UID:fx678-20261218-584d8f04
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -133,7 +133,7 @@ DTEND;TZID=Asia/Shanghai:20261222T130000
 LOCATION:德国
 SUMMARY:📊 德国 11月 新车登记年率 (%)
 DESCRIPTION:📊 财经数据\n区域: 德国\n前值: 4.9 | 预测: - | 公布: -\n-- 德国 11月 新车登记月率 (%): 前值: 1.7 | 预测: - | 公布: -\n-- 欧盟 11月 新车登记年率 (%): 前值: 5.4 | 预测: - | 公布: -\n-- 欧盟 11月 新车登记数量 (辆): 前值: 915704 | 预测: - | 公布: -\n-- 欧盟 11月 新车登记月率 (%): 前值: 2.6 | 预测: - | 公布: -
-UID:fx678-20261222-63d5d9b7
+UID:fx678-20261222-2fc0a573
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
