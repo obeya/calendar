@@ -16,60 +16,12 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=Asia/Shanghai:20261218T053000
-DTEND;TZID=Asia/Shanghai:20261218T053000
-LOCATION:美国
-SUMMARY:📊 美国 截至12月16日 美联储资产负债表 (万亿美元)
-DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 6.81 | 预测: - | 公布: 6.8
-UID:fx678-20261218-0306ec9a
-CATEGORIES:财经数据
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-BEGIN:VALARM
-TRIGGER;RELATED=START:-PT15M
-ACTION:AUDIO
-ATTACH;VALUE=URI:Basso
-DESCRIPTION:📊 美国 截至12月16日 美联储资产负债表 (万亿美元)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Asia/Shanghai:20261218T213000
-DTEND;TZID=Asia/Shanghai:20261218T213000
-LOCATION:美国
-SUMMARY:📊 美国 第三季度 经常帐 (亿美元)
-DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: -2460 | 预测: -3200 | 公布: -3614
-UID:fx678-20261218-70e2bee1
-CATEGORIES:财经数据
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-BEGIN:VALARM
-TRIGGER;RELATED=START:-PT15M
-ACTION:AUDIO
-ATTACH;VALUE=URI:Basso
-DESCRIPTION:📊 美国 第三季度 经常帐 (亿美元)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Asia/Shanghai:20261218T230000
-DTEND;TZID=Asia/Shanghai:20261218T230000
-LOCATION:美国
-SUMMARY:📊 美国 12月 密歇根大学消费者信心指数终值
-DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 55.7 | 预测: 55.7 | 公布: 56.4
-UID:fx678-20261218-2b37d7c9
-CATEGORIES:财经数据
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-BEGIN:VALARM
-TRIGGER;RELATED=START:-PT15M
-ACTION:AUDIO
-ATTACH;VALUE=URI:Basso
-DESCRIPTION:📊 美国 12月 密歇根大学消费者信心指数终值
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=Asia/Shanghai:20261219T020000
 DTEND;TZID=Asia/Shanghai:20261219T020000
 LOCATION:美国
 SUMMARY:📊 美国 截至12月18日当周 全美钻井总数 (口)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 608 | 预测: - | 公布: 612\n-- 美国 截至12月18日当周 石油钻井总数 (口) ★★★: 前值: 472 | 预测: - | 公布: 476
-UID:fx678-20261219-63474676
+UID:fx678-20261219-64733d74
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -85,7 +37,7 @@ DTEND;TZID=Asia/Shanghai:20261222T211500
 LOCATION:美国
 SUMMARY:📊 美国 截至12月5日当周 ADP就业周度发布变动 (万人)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 0.13 | 预测: - | 公布: -
-UID:fx678-20261222-0a6987f3
+UID:fx678-20261222-6220b19f
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -101,7 +53,7 @@ DTEND;TZID=Asia/Shanghai:20261222T230000
 LOCATION:美国
 SUMMARY:📊 美国 12月 谘商会消费者信心指数
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 103.3 | 预测: 98.2 | 公布: -
-UID:fx678-20261222-183d6124
+UID:fx678-20261222-1fae8180
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -117,7 +69,7 @@ DTEND;TZID=Asia/Shanghai:20261223T053000
 LOCATION:美国
 SUMMARY:📊 美国 截至12月18日当周 API原油库存变动 (万桶)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: -143.2 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 API汽油库存变动 (万桶) ★★★: 前值: 49.5 | 预测: - | 公布: -
-UID:fx678-20261223-160e0bbe
+UID:fx678-20261223-4655ccda
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -133,7 +85,7 @@ DTEND;TZID=Asia/Shanghai:20261223T210000
 LOCATION:美国
 SUMMARY:📊 美国 11月 营建许可月率修正值 (%)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: -8.2 | 预测: - | 公布: -\n-- 美国 11月 营建许可年化总数修正值 (万户) ★★★: 前值: 119.1 | 预测: - | 公布: -
-UID:fx678-20261223-3362698a
+UID:fx678-20261223-4c95fa9d
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -149,7 +101,7 @@ DTEND;TZID=Asia/Shanghai:20261223T213000
 LOCATION:美国
 SUMMARY:📊 美国 11月 个人支出月率 (%)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 0.3 | 预测: - | 公布: -
-UID:fx678-20261223-52e52d5f
+UID:fx678-20261223-265ef3db
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -165,7 +117,7 @@ DTEND;TZID=Asia/Shanghai:20261223T213000
 LOCATION:美国
 SUMMARY:📊 美国 11月 PCE物价指数年率 (%)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 3.8 | 预测: 3.7 | 公布: -\n-- 美国 11月 核心PCE物价指数年率 (%) ★★★: 前值: 3.3 | 预测: 3.3 | 公布: -
-UID:fx678-20261223-10f6b053
+UID:fx678-20261223-16d1d0e6
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -181,7 +133,7 @@ DTEND;TZID=Asia/Shanghai:20261223T213000
 LOCATION:美国
 SUMMARY:📊 美国 第三季度 实际GDP年化季率终值 (%)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 4.3 | 预测: 4.3 | 公布: -\n-- 美国 第三季度 GDP价格指数季率终值 (%) ★★★: 前值: 1.9 | 预测: 1.9 | 公布: -\n-- 美国 第三季度 核心PCE物价指数年化季率终值 (%) ★★★: 前值: 2.5 | 预测: 2.5 | 公布: -\n-- 美国 第三季度 消费者支出年化季率终值 (%) ★★★: 前值: 4.2 | 预测: 4 | 公布: -\n-- 美国 第三季度 GDP隐性平减指数季率-季调后终值 (%) ★★★: 前值: 1.8 | 预测: - | 公布: -
-UID:fx678-20261223-7a96cf40
+UID:fx678-20261223-430c1f95
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -197,7 +149,7 @@ DTEND;TZID=Asia/Shanghai:20261223T213000
 LOCATION:美国
 SUMMARY:📊 美国 11月 耐用品订单月率初值 (%)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 0.2 | 预测: -0.3 | 公布: -
-UID:fx678-20261223-43061d2f
+UID:fx678-20261223-1a9f826b
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -213,7 +165,7 @@ DTEND;TZID=Asia/Shanghai:20261223T230000
 LOCATION:美国
 SUMMARY:📊 美国 11月 季调后新屋销售年化总数 (万户)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 70.1 | 预测: - | 公布: -
-UID:fx678-20261223-4f8f7563
+UID:fx678-20261223-52872c41
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -229,7 +181,7 @@ DTEND;TZID=Asia/Shanghai:20261223T233000
 LOCATION:美国
 SUMMARY:📊 美国 截至12月18日当周 EIA原油库存变动 (万桶)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: -207.4 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA汽油库存变动 (万桶) ★★★: 前值: 310.9 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA精炼油库存变动 (万桶) ★★★: 前值: 63.7 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA俄克拉荷马州-库欣原油库存 (万桶) ★★★: 前值: -25.7 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA每周原油进口变动 (万桶) ★★★: 前值: -169 | 预测: - | 公布: -
-UID:fx678-20261223-4b36a31c
+UID:fx678-20261223-172e4190
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -245,7 +197,7 @@ DTEND;TZID=Asia/Shanghai:20261224T020000
 LOCATION:美国
 SUMMARY:📊 美国 截至12月25日当周 全美钻井总数 (口)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 石油钻井总数 (口) ★★★: 前值:  | 预测: - | 公布: -
-UID:fx678-20261224-73e0ebf7
+UID:fx678-20261224-31503b85
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -261,7 +213,7 @@ DTEND;TZID=Asia/Shanghai:20261224T213000
 LOCATION:美国
 SUMMARY:📊 美国 截至12月19日当周 初请失业金人数 (万)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 18.1 | 预测: 19.5 | 公布: -\n-- 美国 截至12月19日当周 续请失业金人数 (万) ★★★: 前值: 168.3 | 预测: - | 公布: -
-UID:fx678-20261224-7f3db84f
+UID:fx678-20261224-28a46500
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -277,7 +229,7 @@ DTEND;TZID=Asia/Shanghai:20261225T053000
 LOCATION:美国
 SUMMARY:📊 美国 截至12月23日 美联储资产负债表 (万亿美元)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 6.8 | 预测: - | 公布: -
-UID:fx678-20261225-04f4cb24
+UID:fx678-20261225-55bbeb65
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
