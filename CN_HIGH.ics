@@ -20,8 +20,8 @@ DTSTART;TZID=Asia/Shanghai:20261221T090000
 DTEND;TZID=Asia/Shanghai:20261221T090000
 LOCATION:中国
 SUMMARY:📊 中国 12月 一年期贷款市场报价利率LPR (%)
-DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 3 | 预测: 3 | 公布: -\n-- 中国 12月 五年期贷款市场报价利率LPR (%) ★★★: 前值: 3.5 | 预测: 3.5 | 公布: -
-UID:fx678-20261221-13a2ebf6
+DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 3 | 预测: 3 | 公布: 3\n-- 中国 12月 五年期贷款市场报价利率LPR (%) ★★★: 前值: 3.5 | 预测: 3.5 | 公布: 3.5
+UID:fx678-20261221-4682786b
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -37,7 +37,7 @@ DTEND;TZID=Asia/Shanghai:20261227T093000
 LOCATION:中国
 SUMMARY:📊 中国 11月 规模以上工业企业利润年率-年初至今 (%)
 DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 16 | 预测: - | 公布: -\n-- 中国 11月 规模以上工业企业利润年率-单月 (%) ★★★: 前值: 20.1 | 预测: - | 公布: -
-UID:fx678-20261227-0e46646a
+UID:fx678-20261227-3c801ca5
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
