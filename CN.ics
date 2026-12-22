@@ -16,44 +16,12 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=Asia/Shanghai:20261221T090000
-DTEND;TZID=Asia/Shanghai:20261221T090000
-LOCATION:中国
-SUMMARY:📊 中国 12月 一年期贷款市场报价利率LPR (%)
-DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 3 | 预测: 3 | 公布: 3\n-- 中国 12月 五年期贷款市场报价利率LPR (%) ★★★: 前值: 3.5 | 预测: 3.5 | 公布: 3.5
-UID:fx678-20261221-4682786b
-CATEGORIES:财经数据
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-BEGIN:VALARM
-TRIGGER;RELATED=START:-PT15M
-ACTION:AUDIO
-ATTACH;VALUE=URI:Basso
-DESCRIPTION:📊 中国 12月 一年期贷款市场报价利率LPR (%)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Asia/Shanghai:20261222T110800
-DTEND;TZID=Asia/Shanghai:20261222T110800
-LOCATION:中国
-SUMMARY:📊 中国 1-11月 全国发电装机容量-年初至今 (万千瓦) (不定时)
-DESCRIPTION:📊 财经数据\n区域: 中国\n前值: 416093 | 预测: - | 公布: -\n-- 中国 1-11月 全国发电装机容量年率-年初至今 (%): 前值: 10.9 | 预测: - | 公布: -\n-- 中国 1-11月 发电装机容量之水核风太阳能-年初至今 (万千瓦): 前值: 256091 | 预测: - | 公布: -
-UID:fx678-20261222-25ece41d
-CATEGORIES:财经数据
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-BEGIN:VALARM
-TRIGGER;RELATED=START:-PT15M
-ACTION:AUDIO
-ATTACH;VALUE=URI:Basso
-DESCRIPTION:📊 中国 1-11月 全国发电装机容量-年初至今 (万千瓦) (不定时)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=Asia/Shanghai:20261222T160000
 DTEND;TZID=Asia/Shanghai:20261222T160000
 LOCATION:中国
 SUMMARY:📊 中国 11月 实际外商直接投资年率CNY-年初至今 (%) (1222-1222几点不定)
 DESCRIPTION:📊 财经数据\n区域: 中国\n前值: -2.4 | 预测: - | 公布: -
-UID:fx678-20261222-7e02c3ef
+UID:fx678-20261222-781bddb0
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -64,12 +32,28 @@ DESCRIPTION:📊 中国 11月 实际外商直接投资年率CNY-年初至今 (%)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=Asia/Shanghai:20261223T110800
+DTEND;TZID=Asia/Shanghai:20261223T110800
+LOCATION:中国
+SUMMARY:📊 中国 1-11月 全国发电装机容量-年初至今 (万千瓦) (不定时)
+DESCRIPTION:📊 财经数据\n区域: 中国\n前值: 416093 | 预测: - | 公布: -\n-- 中国 1-11月 全国发电装机容量年率-年初至今 (%): 前值: 10.9 | 预测: - | 公布: -\n-- 中国 1-11月 发电装机容量之水核风太阳能-年初至今 (万千瓦): 前值: 256091 | 预测: - | 公布: -
+UID:fx678-20261223-0cc5563f
+CATEGORIES:财经数据
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT15M
+ACTION:AUDIO
+ATTACH;VALUE=URI:Basso
+DESCRIPTION:📊 中国 1-11月 全国发电装机容量-年初至今 (万千瓦) (不定时)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=Asia/Shanghai:20261224T090000
 DTEND;TZID=Asia/Shanghai:20261224T090000
 LOCATION:中国
 SUMMARY:📊 中国 11月 Swift人民币在全球支付中占比 (%)
 DESCRIPTION:📊 财经数据\n区域: 中国\n前值: 2.95 | 预测: - | 公布: -
-UID:fx678-20261224-15190d19
+UID:fx678-20261224-323d2c46
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -85,7 +69,7 @@ DTEND;TZID=Asia/Shanghai:20261227T093000
 LOCATION:中国
 SUMMARY:📊 中国 11月 规模以上工业企业利润年率-年初至今 (%)
 DESCRIPTION:📊 财经数据\n区域: 中国\n重要性: ★★★\n前值: 16 | 预测: - | 公布: -\n-- 中国 11月 规模以上工业企业利润金额-年初至今 (亿元): 前值: 67373.6 | 预测: - | 公布: -\n-- 中国 11月 规模以上工业企业利润年率-单月 (%) ★★★: 前值: 20.1 | 预测: - | 公布: -
-UID:fx678-20261227-3c801ca5
+UID:fx678-20261227-756f40f0
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM

@@ -16,28 +16,12 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=Asia/Shanghai:20261221T213000
-DTEND;TZID=Asia/Shanghai:20261221T213000
-LOCATION:美国
-SUMMARY:📊 美国 11月 芝加哥联储全国活动指数变动
-DESCRIPTION:📊 财经数据\n区域: 美国\n前值: -0.06 | 预测: - | 公布: -0.15
-UID:fx678-20261221-0cf3fd7e
-CATEGORIES:财经数据
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-BEGIN:VALARM
-TRIGGER;RELATED=START:-PT15M
-ACTION:AUDIO
-ATTACH;VALUE=URI:Basso
-DESCRIPTION:📊 美国 11月 芝加哥联储全国活动指数变动
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=Asia/Shanghai:20261222T003000
 DTEND;TZID=Asia/Shanghai:20261222T003000
 LOCATION:美国
 SUMMARY:📊 美国 12月21日 6个月期国债竞拍-总金额 (亿美元)
 DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 884.17 | 预测: - | 公布: 890.7\n-- 美国 12月21日 6个月期国债竞拍-中标利率 (%): 前值: 4.43 | 预测: - | 公布: 4.5\n-- 美国 12月21日 6个月期国债竞拍-投标倍数 (亿美元): 前值: 2.76 | 预测: - | 公布: 2.69\n-- 美国 12月21日 6个月期国债竞拍-高配置百分比 (%): 前值: 76.63 | 预测: - | 公布: 10.68
-UID:fx678-20261222-47cabc14
+UID:fx678-20261222-3769fb56
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -53,7 +37,7 @@ DTEND;TZID=Asia/Shanghai:20261222T003000
 LOCATION:美国
 SUMMARY:📊 美国 12月21日 3个月期国债竞拍-总金额 (亿美元)
 DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 1024.34 | 预测: - | 公布: 1031.92\n-- 美国 12月21日 3个月期国债竞拍-中标利率 (%): 前值: 4.28 | 预测: - | 公布: 4.35\n-- 美国 12月21日 3个月期国债竞拍-投标倍数 (亿美元): 前值: 2.72 | 预测: - | 公布: 2.82\n-- 美国 12月21日 3个月期国债竞拍-高配置百分比 (%): 前值: 48.07 | 预测: - | 公布: 4
-UID:fx678-20261222-1426dd7b
+UID:fx678-20261222-48abd6c8
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -68,8 +52,8 @@ DTSTART;TZID=Asia/Shanghai:20261222T063000
 DTEND;TZID=Asia/Shanghai:20261222T063000
 LOCATION:美国
 SUMMARY:📊 美国 12月18日 NYMEX铂金库存-每日更新 (百盎司)
-DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 2324.74 | 预测: - | 公布: -\n-- 美国 12月18日 NYMEX铂金库存变动-每日 (百盎司): 前值: -39.59 | 预测: - | 公布: -\n-- 美国 12月18日 NYMEX钯金库存-每日更新 (百盎司): 前值: 1939.49 | 预测: - | 公布: -\n-- 美国 12月18日 NYMEX钯金库存变动-每日 (百盎司): 前值: -108.05 | 预测: - | 公布: -
-UID:fx678-20261222-4377f423
+DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 2324.74 | 预测: - | 公布: 2318.6\n-- 美国 12月18日 NYMEX铂金库存变动-每日 (百盎司): 前值: -39.59 | 预测: - | 公布: -6.14\n-- 美国 12月18日 NYMEX钯金库存-每日更新 (百盎司): 前值: 1939.49 | 预测: - | 公布: 1934.5\n-- 美国 12月18日 NYMEX钯金库存变动-每日 (百盎司): 前值: -108.05 | 预测: - | 公布: -4.99
+UID:fx678-20261222-5e30ea9f
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -84,8 +68,8 @@ DTSTART;TZID=Asia/Shanghai:20261222T211500
 DTEND;TZID=Asia/Shanghai:20261222T211500
 LOCATION:美国
 SUMMARY:📊 美国 截至12月5日当周 ADP就业周度发布变动 (万人)
-DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 0.13 | 预测: - | 公布: -
-UID:fx678-20261222-0e178d08
+DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 0.13 | 预测: - | 公布: 0.47
+UID:fx678-20261222-247e5c1c
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -100,8 +84,8 @@ DTSTART;TZID=Asia/Shanghai:20261222T215500
 DTEND;TZID=Asia/Shanghai:20261222T215500
 LOCATION:美国
 SUMMARY:📊 美国 截至12月14日当周 红皮书商业零售销售年率 (%)
-DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 9.8 | 预测: - | 公布: -
-UID:fx678-20261222-7bbcf1d7
+DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 9.8 | 预测: - | 公布: 11.6
+UID:fx678-20261222-0147da31
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -116,8 +100,8 @@ DTSTART;TZID=Asia/Shanghai:20261222T230000
 DTEND;TZID=Asia/Shanghai:20261222T230000
 LOCATION:美国
 SUMMARY:📊 美国 12月 谘商会消费者信心指数
-DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 103.3 | 预测: 101.9 | 公布: -\n-- 美国 12月 谘商会消费者预期指数: 前值: 83.6 | 预测: - | 公布: -\n-- 美国 12月 谘商会消费者现况指数: 前值: 132.8 | 预测: - | 公布: -
-UID:fx678-20261222-0bd0ac76
+DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 103.3 | 预测: 102 | 公布: 92.2\n-- 美国 12月 谘商会消费者预期指数: 前值: 83.6 | 预测: - | 公布: 73.8\n-- 美国 12月 谘商会消费者现况指数: 前值: 132.8 | 预测: - | 公布: 119.9
+UID:fx678-20261222-22870426
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -132,8 +116,8 @@ DTSTART;TZID=Asia/Shanghai:20261222T230000
 DTEND;TZID=Asia/Shanghai:20261222T230000
 LOCATION:美国
 SUMMARY:📊 美国 12月 里士满联储制造业指数
-DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 3 | 预测: - | 公布: -\n-- 美国 12月 里士满联储制造业装船指数: 前值: 2 | 预测: - | 公布: -\n-- 美国 12月 里士满联储制造业新订单指数: 前值: 2 | 预测: - | 公布: -\n-- 美国 12月 里士满联储制造业就业指数: 前值: 6 | 预测: - | 公布: -
-UID:fx678-20261222-48f1dab2
+DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 3 | 预测: - | 公布: 4\n-- 美国 12月 里士满联储制造业装船指数: 前值: 2 | 预测: - | 公布: 7\n-- 美国 12月 里士满联储制造业新订单指数: 前值: 2 | 预测: - | 公布: -3\n-- 美国 12月 里士满联储制造业就业指数: 前值: 6 | 预测: - | 公布: 10
+UID:fx678-20261222-290852ce
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -148,8 +132,8 @@ DTSTART;TZID=Asia/Shanghai:20261222T230000
 DTEND;TZID=Asia/Shanghai:20261222T230000
 LOCATION:美国
 SUMMARY:📊 美国 12月 里士满联储服务业收入指数
-DESCRIPTION:📊 财经数据\n区域: 美国\n前值: -7 | 预测: - | 公布: -
-UID:fx678-20261222-38a3eb16
+DESCRIPTION:📊 财经数据\n区域: 美国\n前值: -7 | 预测: - | 公布: -8
+UID:fx678-20261222-1f55d083
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -164,8 +148,8 @@ DTSTART;TZID=Asia/Shanghai:20261223T003000
 DTEND;TZID=Asia/Shanghai:20261223T003000
 LOCATION:美国
 SUMMARY:📊 美国 12月22日 12个月期国债竞拍-总金额 (亿美元)
-DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 581.11 | 预测: - | 公布: -\n-- 美国 12月22日 12个月期国债竞拍-中标利率 (%): 前值: 4.37 | 预测: - | 公布: -\n-- 美国 12月22日 12个月期国债竞拍-投标倍数 (亿美元): 前值: 3.04 | 预测: - | 公布: -\n-- 美国 12月22日 12个月期国债竞拍-高配置百分比 (%): 前值: 96.47 | 预测: - | 公布: -
-UID:fx678-20261223-0efc969b
+DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 581.11 | 预测: - | 公布: 586.56\n-- 美国 12月22日 12个月期国债竞拍-中标利率 (%): 前值: 4.37 | 预测: - | 公布: 4.51\n-- 美国 12月22日 12个月期国债竞拍-投标倍数 (亿美元): 前值: 3.04 | 预测: - | 公布: 3.25\n-- 美国 12月22日 12个月期国债竞拍-高配置百分比 (%): 前值: 96.47 | 预测: - | 公布: 54.19
+UID:fx678-20261223-2fcefd76
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -179,41 +163,9 @@ BEGIN:VEVENT
 DTSTART;TZID=Asia/Shanghai:20261223T020000
 DTEND;TZID=Asia/Shanghai:20261223T020000
 LOCATION:美国
-SUMMARY:📊 美国 11月 季调后货币供应M2金额 (亿美元)
-DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 235328 | 预测: - | 公布: -\n-- 美国 11月 季调后货币供应M1金额 (亿美元): 前值: 201669 | 预测: - | 公布: -
-UID:fx678-20261223-6130ad62
-CATEGORIES:财经数据
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-BEGIN:VALARM
-TRIGGER;RELATED=START:-PT15M
-ACTION:AUDIO
-ATTACH;VALUE=URI:Basso
-DESCRIPTION:📊 美国 11月 季调后货币供应M2金额 (亿美元)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Asia/Shanghai:20261223T020000
-DTEND;TZID=Asia/Shanghai:20261223T020000
-LOCATION:美国
-SUMMARY:📊 美国 12月22日 5年期TIPS竞拍-总金额 (亿美元)
-DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 260 | 预测: - | 公布: -\n-- 美国 12月22日 5年期TIPS竞拍-高收益率 (亿美元): 前值: 2.37 | 预测: - | 公布: -\n-- 美国 12月22日 5年期TIPS竞拍-投标倍数 (亿美元): 前值: 2.41 | 预测: - | 公布: -\n-- 美国 12月22日 5年期TIPS竞拍-高配置百分比 (亿美元): 前值: 68.33 | 预测: - | 公布: -
-UID:fx678-20261223-7defbbe2
-CATEGORIES:财经数据
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-BEGIN:VALARM
-TRIGGER;RELATED=START:-PT15M
-ACTION:AUDIO
-ATTACH;VALUE=URI:Basso
-DESCRIPTION:📊 美国 12月22日 5年期TIPS竞拍-总金额 (亿美元)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Asia/Shanghai:20261223T020000
-DTEND;TZID=Asia/Shanghai:20261223T020000
-LOCATION:美国
 SUMMARY:📊 美国 12月22日 20年期国债竞拍-总金额 (亿美元)
-DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 160 | 预测: - | 公布: -\n-- 美国 12月22日 20年期国债竞拍-高收益率 (%): 前值: 5.46 | 预测: - | 公布: -\n-- 美国 12月22日 20年期国债竞拍-投标倍数 (倍): 前值: 2.63 | 预测: - | 公布: -\n-- 美国 12月22日 20年期国债竞拍-高配置百分比 (%): 前值: 70.87 | 预测: - | 公布: -
-UID:fx678-20261223-050c198d
+DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 160 | 预测: - | 公布: 130\n-- 美国 12月22日 20年期国债竞拍-高收益率 (%): 前值: 5.46 | 预测: - | 公布: 5.44\n-- 美国 12月22日 20年期国债竞拍-投标倍数 (倍): 前值: 2.63 | 预测: - | 公布: 2.8\n-- 美国 12月22日 20年期国债竞拍-高配置百分比 (%): 前值: 70.87 | 预测: - | 公布: 19.58
+UID:fx678-20261223-15b32a2e
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -228,8 +180,8 @@ DTSTART;TZID=Asia/Shanghai:20261223T053000
 DTEND;TZID=Asia/Shanghai:20261223T053000
 LOCATION:美国
 SUMMARY:📊 美国 截至12月18日当周 API原油库存变动 (万桶)
-DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: -143.2 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 API馏分油库存变动 (万桶): 前值: 25.5 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 API汽油库存变动 (万桶) ★★★: 前值: 49.5 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 API库欣原油库存变动 (万桶): 前值: -69.5 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 API每周取暖油库存 (万桶): 前值: 39.8 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 API每周原油进口 (万桶): 前值: -98 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 API每周成品油进口 (万桶): 前值: -34.1 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 API每周投产原油量 (万桶): 前值: -6.7 | 预测: - | 公布: -
-UID:fx678-20261223-416cfed3
+DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: -143.2 | 预测: -26 | 公布: -\n-- 美国 截至12月18日当周 API馏分油库存变动 (万桶): 前值: 25.5 | 预测: 62 | 公布: -\n-- 美国 截至12月18日当周 API汽油库存变动 (万桶) ★★★: 前值: 49.5 | 预测: 181 | 公布: -\n-- 美国 截至12月18日当周 API库欣原油库存变动 (万桶): 前值: -69.5 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 API每周取暖油库存 (万桶): 前值: 39.8 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 API每周原油进口 (万桶): 前值: -98 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 API每周成品油进口 (万桶): 前值: -34.1 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 API每周投产原油量 (万桶): 前值: -6.7 | 预测: - | 公布: -
+UID:fx678-20261223-70884b8f
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -244,8 +196,8 @@ DTSTART;TZID=Asia/Shanghai:20261223T063000
 DTEND;TZID=Asia/Shanghai:20261223T063000
 LOCATION:美国
 SUMMARY:📊 美国 12月21日 NYMEX铂金库存-每日更新 (百盎司)
-DESCRIPTION:📊 财经数据\n区域: 美国\n前值:  | 预测: - | 公布: -\n-- 美国 12月21日 NYMEX铂金库存变动-每日 (百盎司): 前值:  | 预测: - | 公布: -\n-- 美国 12月21日 NYMEX钯金库存-每日更新 (百盎司): 前值:  | 预测: - | 公布: -\n-- 美国 12月21日 NYMEX钯金库存变动-每日 (百盎司): 前值:  | 预测: - | 公布: -
-UID:fx678-20261223-327d12bd
+DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 2318.6 | 预测: - | 公布: -\n-- 美国 12月21日 NYMEX铂金库存变动-每日 (百盎司): 前值: -6.14 | 预测: - | 公布: -\n-- 美国 12月21日 NYMEX钯金库存-每日更新 (百盎司): 前值: 1934.5 | 预测: - | 公布: -\n-- 美国 12月21日 NYMEX钯金库存变动-每日 (百盎司): 前值: -4.99 | 预测: - | 公布: -
+UID:fx678-20261223-74a3bd7d
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -261,7 +213,7 @@ DTEND;TZID=Asia/Shanghai:20261223T200000
 LOCATION:美国
 SUMMARY:📊 美国 截至12月18日当周 MBA抵押贷款申请活动指数
 DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 200.9 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 MBA抵押贷款申请活动指数周环比 (%): 前值: -0.9 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 MBA抵押贷款购买指数: 前值: 148.7 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 MBA抵押贷款再融资活动指数: 前值: 502.7 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 MBA30年期固定抵押贷款利率 (%): 前值: 7.32 | 预测: - | 公布: -
-UID:fx678-20261223-6f177867
+UID:fx678-20261223-6d62bedd
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -277,7 +229,7 @@ DTEND;TZID=Asia/Shanghai:20261223T210000
 LOCATION:美国
 SUMMARY:📊 美国 11月 营建许可月率修正值 (%)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: -8.2 | 预测: - | 公布: -\n-- 美国 11月 营建许可年化总数修正值 (万户) ★★★: 前值: 119.1 | 预测: - | 公布: -
-UID:fx678-20261223-17db84a5
+UID:fx678-20261223-215dddf1
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -293,7 +245,7 @@ DTEND;TZID=Asia/Shanghai:20261223T213000
 LOCATION:美国
 SUMMARY:📊 美国 11月 个人支出月率 (%)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 0.3 | 预测: - | 公布: -\n-- 美国 11月 个人收入月率 (%): 前值: 0.7 | 预测: 0.3 | 公布: -\n-- 美国 11月 实际个人消费支出月率 (%): 前值: 0 | 预测: - | 公布: -
-UID:fx678-20261223-0668cd31
+UID:fx678-20261223-4995ba5b
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -309,7 +261,7 @@ DTEND;TZID=Asia/Shanghai:20261223T213000
 LOCATION:美国
 SUMMARY:📊 美国 11月 PCE物价指数年率 (%)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 3.8 | 预测: 3.7 | 公布: -\n-- 美国 11月 核心PCE物价指数月率 (%): 前值: 0.3 | 预测: 0.3 | 公布: -\n-- 美国 11月 核心PCE物价指数年率 (%) ★★★: 前值: 3.3 | 预测: 3.4 | 公布: -\n-- 美国 11月 PCE物价指数月率 (%): 前值: 0.3 | 预测: 0.1 | 公布: -
-UID:fx678-20261223-5ba9194e
+UID:fx678-20261223-348eb72e
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -324,8 +276,8 @@ DTSTART;TZID=Asia/Shanghai:20261223T213000
 DTEND;TZID=Asia/Shanghai:20261223T213000
 LOCATION:美国
 SUMMARY:📊 美国 第三季度 实际GDP年化季率终值 (%)
-DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 4.3 | 预测: 4.3 | 公布: -\n-- 美国 第三季度 企业获利年化季率修正值 (%): 前值: 3.8 | 预测: - | 公布: -\n-- 美国 第三季度 GDP价格指数季率终值 (%) ★★★: 前值: 1.9 | 预测: 1.9 | 公布: -\n-- 美国 第三季度 核心PCE物价指数年化季率终值 (%) ★★★: 前值: 2.5 | 预测: 2.5 | 公布: -\n-- 美国 第三季度 消费者支出年化季率终值 (%) ★★★: 前值: 4.2 | 预测: 4 | 公布: -\n-- 美国 第三季度 最终销售年化季率终值 (%): 前值: 2.6 | 预测: - | 公布: -\n-- 美国 第三季度 PCE物价指数年化季率终值 (%): 前值: 2.1 | 预测: - | 公布: -\n-- 美国 第三季度 GDP隐性平减指数季率-季调后终值 (%) ★★★: 前值: 1.8 | 预测: - | 公布: -
-UID:fx678-20261223-1c32daef
+DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 4.3 | 预测: 4.3 | 公布: -\n-- 美国 第三季度 企业获利年化季率修正值 (%): 前值: 3.8 | 预测: - | 公布: -\n-- 美国 第三季度 GDP价格指数季率终值 (%) ★★★: 前值: 1.9 | 预测: 1.9 | 公布: -\n-- 美国 第三季度 核心PCE物价指数年化季率终值 (%) ★★★: 前值: 2.5 | 预测: 2.5 | 公布: -\n-- 美国 第三季度 消费者支出年化季率终值 (%) ★★★: 前值: 4.2 | 预测: 4 | 公布: -\n-- 美国 第三季度 最终销售年化季率终值 (%): 前值: 2.6 | 预测: 2.6 | 公布: -\n-- 美国 第三季度 PCE物价指数年化季率终值 (%): 前值: 2.1 | 预测: - | 公布: -\n-- 美国 第三季度 GDP隐性平减指数季率-季调后终值 (%) ★★★: 前值: 1.8 | 预测: 1.9 | 公布: -
+UID:fx678-20261223-1d03c033
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -340,8 +292,8 @@ DTSTART;TZID=Asia/Shanghai:20261223T213000
 DTEND;TZID=Asia/Shanghai:20261223T213000
 LOCATION:美国
 SUMMARY:📊 美国 11月 耐用品订单月率初值 (%)
-DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 0.2 | 预测: -0.5 | 公布: -\n-- 美国 11月 扣除飞机非国防资本品订单月率初值 (%): 前值: 1.2 | 预测: 0.8 | 公布: -\n-- 美国 11月 扣除运输耐用品订单月率初值 (%): 前值: 0.5 | 预测: 0.5 | 公布: -\n-- 美国 11月 扣除飞机非国防资本品出货月率初值 (%): 前值: 0.6 | 预测: - | 公布: -\n-- 美国 11月 扣除国防耐用品订单月率初值 (%): 前值: 0.4 | 预测: - | 公布: -
-UID:fx678-20261223-77929b84
+DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 0.2 | 预测: -0.6 | 公布: -\n-- 美国 11月 扣除飞机非国防资本品订单月率初值 (%): 前值: 1.2 | 预测: 0.7 | 公布: -\n-- 美国 11月 扣除运输耐用品订单月率初值 (%): 前值: 0.5 | 预测: 0.5 | 公布: -\n-- 美国 11月 扣除飞机非国防资本品出货月率初值 (%): 前值: 0.6 | 预测: - | 公布: -\n-- 美国 11月 扣除国防耐用品订单月率初值 (%): 前值: 0.4 | 预测: - | 公布: -
+UID:fx678-20261223-6d5bd428
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -356,8 +308,8 @@ DTSTART;TZID=Asia/Shanghai:20261223T213000
 DTEND;TZID=Asia/Shanghai:20261223T213000
 LOCATION:美国
 SUMMARY:📊 美国 截至12月19日当周 初请失业金人数 (万)
-DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 18.1 | 预测: 19.5 | 公布: -\n-- 美国 截至12月12日当周 续请失业金人数 (万) ★★★: 前值: 168.3 | 预测: 168.1 | 公布: -\n-- 美国 截至12月19日当周 初请失业金人数四周均值 (万): 前值: 18.7 | 预测: - | 公布: -
-UID:fx678-20261223-6f3fe915
+DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 18.1 | 预测: 19 | 公布: -\n-- 美国 截至12月12日当周 续请失业金人数 (万) ★★★: 前值: 168.3 | 预测: 167.8 | 公布: -\n-- 美国 截至12月19日当周 初请失业金人数四周均值 (万): 前值: 18.7 | 预测: - | 公布: -
+UID:fx678-20261223-7d946339
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -373,7 +325,7 @@ DTEND;TZID=Asia/Shanghai:20261223T230000
 LOCATION:美国
 SUMMARY:📊 美国 11月 季调后新屋销售年化总数 (万户)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 70.1 | 预测: 65 | 公布: -\n-- 美国 11月 季调后新屋销售年化月率 (%): 前值: 14.2 | 预测: -5.2 | 公布: -
-UID:fx678-20261223-579e7d3c
+UID:fx678-20261223-2e6a82b3
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -389,7 +341,7 @@ DTEND;TZID=Asia/Shanghai:20261223T230000
 LOCATION:美国
 SUMMARY:📊 美国 11月 达拉斯联储PCE指数 (%)
 DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 2.8 | 预测: - | 公布: -
-UID:fx678-20261223-39ee75f3
+UID:fx678-20261223-083e5d24
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -404,8 +356,8 @@ DTSTART;TZID=Asia/Shanghai:20261223T233000
 DTEND;TZID=Asia/Shanghai:20261223T233000
 LOCATION:美国
 SUMMARY:📊 美国 截至12月18日当周 EIA原油库存变动 (万桶)
-DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: -207.4 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 DOE燃料乙醇库存 (万桶): 前值: 2412.1 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 DOE燃料乙醇总产量 (万桶/日): 前值: 120.5 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA精炼厂设备利用率 (%): 前值: 96.9 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA汽油库存变动 (万桶) ★★★: 前值: 310.9 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA精炼油库存变动 (万桶) ★★★: 前值: 63.7 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 DOE原油引伸需求 (万桶/日): 前值: 1999.8 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 DOE汽油引伸需求 (万桶/日): 前值: 938.49 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 DOE蒸馏油引伸需求 (万桶/日): 前值: 556 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA俄克拉荷马州-库欣原油库存 (万桶) ★★★: 前值: -25.7 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA精炼厂设备利用率变动 (%): 前值: -0.8 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA原油总产量 (万桶/日): 前值: 1420.2 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA每周原油进口变动 (万桶) ★★★: 前值: -169 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA每周新配方汽油库存变动 (万桶): 前值: 0.1 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA每周取暖油库存 (万桶): 前值: 15.9 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA每周成品油进口变动 (万桶): 前值: -19.5 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA每周馏分油产量变动 (万桶): 前值: 2.4 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA每周投产原油量变动 (万桶): 前值: -27.2 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA每周汽油产量变动 (万桶): 前值: -2.2 | 预测: - | 公布: -
-UID:fx678-20261223-6583905b
+DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: -207.4 | 预测: -26 | 公布: -\n-- 美国 截至12月18日当周 DOE燃料乙醇库存 (万桶): 前值: 2412.1 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 DOE燃料乙醇总产量 (万桶/日): 前值: 120.5 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA精炼厂设备利用率 (%): 前值: 96.9 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA汽油库存变动 (万桶) ★★★: 前值: 310.9 | 预测: 181 | 公布: -\n-- 美国 截至12月18日当周 EIA精炼油库存变动 (万桶) ★★★: 前值: 63.7 | 预测: 62 | 公布: -\n-- 美国 截至12月18日当周 DOE原油引伸需求 (万桶/日): 前值: 1999.8 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 DOE汽油引伸需求 (万桶/日): 前值: 938.49 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 DOE蒸馏油引伸需求 (万桶/日): 前值: 556 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA俄克拉荷马州-库欣原油库存 (万桶) ★★★: 前值: -25.7 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA精炼厂设备利用率变动 (%): 前值: -0.8 | 预测: -0.2 | 公布: -\n-- 美国 截至12月18日当周 EIA原油总产量 (万桶/日): 前值: 1420.2 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA每周原油进口变动 (万桶) ★★★: 前值: -169 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA每周新配方汽油库存变动 (万桶): 前值: 0.1 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA每周取暖油库存 (万桶): 前值: 15.9 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA每周成品油进口变动 (万桶): 前值: -19.5 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA每周馏分油产量变动 (万桶): 前值: 2.4 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA每周投产原油量变动 (万桶): 前值: -27.2 | 预测: - | 公布: -\n-- 美国 截至12月18日当周 EIA每周汽油产量变动 (万桶): 前值: -2.2 | 预测: - | 公布: -
+UID:fx678-20261223-69258ca4
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -421,7 +373,7 @@ DTEND;TZID=Asia/Shanghai:20261224T003000
 LOCATION:美国
 SUMMARY:📊 美国 12月23日 2年期FRN浮息票据-承兑总额 (亿美元)
 DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 280 | 预测: - | 公布: -\n-- 美国 12月23日 2年期FRN浮息票据-高收益率 (%): 前值: 0.05 | 预测: - | 公布: -\n-- 美国 12月23日 2年期FRN浮息票据-投标倍数 (倍): 前值: 2.87 | 预测: - | 公布: -\n-- 美国 12月23日 2年期FRN浮息票据-高配置百分比 (%): 前值: 57.1 | 预测: - | 公布: -
-UID:fx678-20261224-35056a6c
+UID:fx678-20261224-46288947
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -437,7 +389,7 @@ DTEND;TZID=Asia/Shanghai:20261224T003000
 LOCATION:美国
 SUMMARY:📊 美国 12月23日 4个月国债竞拍-投标倍数 (倍)
 DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 3.14 | 预测: - | 公布: -\n-- 美国 12月23日 4个月国债竞拍-中标利率 (%): 前值: 4.37 | 预测: - | 公布: -
-UID:fx678-20261224-5cde72d2
+UID:fx678-20261224-2c83c837
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -453,7 +405,7 @@ DTEND;TZID=Asia/Shanghai:20261224T020000
 LOCATION:美国
 SUMMARY:📊 美国 截至12月25日当周 全美钻井总数 (口)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 612 | 预测: - | 公布: -\n-- 美国 截至12月25日当周 天然气钻井总数 (口): 前值: 126 | 预测: - | 公布: -\n-- 美国 截至12月25日当周 石油钻井总数 (口) ★★★: 前值: 476 | 预测: - | 公布: -\n-- 美国 截至12月25日当周 混杂钻井总数 (口): 前值: 10 | 预测: - | 公布: -\n-- 北美洲 截至12月25日当周 总钻井总数 (口): 前值: 835 | 预测: - | 公布: -\n-- 北美洲 截至12月25日当周 墨西哥湾总钻井总数 (口): 前值: 11 | 预测: - | 公布: -\n-- 加拿大 截至12月25日当周 总钻井数量 (口): 前值: 223 | 预测: - | 公布: -
-UID:fx678-20261224-6e5372d4
+UID:fx678-20261224-490f5c62
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -464,12 +416,44 @@ DESCRIPTION:📊 美国 截至12月25日当周 全美钻井总数 (口)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=Asia/Shanghai:20261224T020000
+DTEND;TZID=Asia/Shanghai:20261224T020000
+LOCATION:美国
+SUMMARY:📊 美国 11月 季调后货币供应M2金额 (亿美元)
+DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 235328 | 预测: - | 公布: -\n-- 美国 11月 季调后货币供应M1金额 (亿美元): 前值: 201669 | 预测: - | 公布: -
+UID:fx678-20261224-47035702
+CATEGORIES:财经数据
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT15M
+ACTION:AUDIO
+ATTACH;VALUE=URI:Basso
+DESCRIPTION:📊 美国 11月 季调后货币供应M2金额 (亿美元)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Shanghai:20261224T020000
+DTEND;TZID=Asia/Shanghai:20261224T020000
+LOCATION:美国
+SUMMARY:📊 美国 12月22日 5年期TIPS竞拍-总金额 (亿美元)
+DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 260 | 预测: - | 公布: -\n-- 美国 12月22日 5年期TIPS竞拍-高收益率 (亿美元): 前值: 2.37 | 预测: - | 公布: -\n-- 美国 12月22日 5年期TIPS竞拍-投标倍数 (亿美元): 前值: 2.41 | 预测: - | 公布: -\n-- 美国 12月22日 5年期TIPS竞拍-高配置百分比 (亿美元): 前值: 68.33 | 预测: - | 公布: -
+UID:fx678-20261224-5a67133c
+CATEGORIES:财经数据
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT15M
+ACTION:AUDIO
+ATTACH;VALUE=URI:Basso
+DESCRIPTION:📊 美国 12月22日 5年期TIPS竞拍-总金额 (亿美元)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=Asia/Shanghai:20261224T063000
 DTEND;TZID=Asia/Shanghai:20261224T063000
 LOCATION:美国
 SUMMARY:📊 美国 12月22日 NYMEX铂金库存-每日更新 (百盎司)
 DESCRIPTION:📊 财经数据\n区域: 美国\n前值:  | 预测: - | 公布: -\n-- 美国 12月22日 NYMEX铂金库存变动-每日 (百盎司): 前值:  | 预测: - | 公布: -\n-- 美国 12月22日 NYMEX钯金库存-每日更新 (百盎司): 前值:  | 预测: - | 公布: -\n-- 美国 12月22日 NYMEX钯金库存变动-每日 (百盎司): 前值:  | 预测: - | 公布: -
-UID:fx678-20261224-72342386
+UID:fx678-20261224-3905ba5c
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -485,7 +469,7 @@ DTEND;TZID=Asia/Shanghai:20261224T233000
 LOCATION:美国
 SUMMARY:📊 美国 截至12月14日当周 EIA天然气库存变动 (亿立方英尺)
 DESCRIPTION:📊 财经数据\n区域: 美国\n前值: -550 | 预测: -420 | 公布: -\n-- 美国 截至12月14日当周 EIA天然气隐含流量 (亿立方英尺): 前值: -550 | 预测: - | 公布: -
-UID:fx678-20261224-39e3f0b5
+UID:fx678-20261224-3e3b742a
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -501,7 +485,7 @@ DTEND;TZID=Asia/Shanghai:20261225T003000
 LOCATION:美国
 SUMMARY:📊 美国 12月25日 8周国债竞拍-投标倍数 (倍)
 DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 2.81 | 预测: - | 公布: -\n-- 美国 12月25日 8周国债竞拍-中标利率 (%): 前值: 4.25 | 预测: - | 公布: -
-UID:fx678-20261225-0da13563
+UID:fx678-20261225-72e71db6
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -517,7 +501,7 @@ DTEND;TZID=Asia/Shanghai:20261225T003000
 LOCATION:美国
 SUMMARY:📊 美国 12月24日 4星期国债竞拍-总金额 (亿美元)
 DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 1082.17 | 预测: - | 公布: -\n-- 美国 12月24日 4星期国债竞拍-中标利率 (%): 前值: 4.14 | 预测: - | 公布: -\n-- 美国 12月24日 4星期国债竞拍-高配置百分比 (%): 前值: 11.97 | 预测: - | 公布: -
-UID:fx678-20261225-59babd03
+UID:fx678-20261225-75e2ecc3
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -533,7 +517,7 @@ DTEND;TZID=Asia/Shanghai:20261225T003000
 LOCATION:美国
 SUMMARY:📊 美国 12月24日 4星期国债竞拍-投标倍数 (倍)
 DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 2.94 | 预测: - | 公布: -
-UID:fx678-20261225-5967ce17
+UID:fx678-20261225-0ba1be18
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -549,7 +533,7 @@ DTEND;TZID=Asia/Shanghai:20261225T053000
 LOCATION:美国
 SUMMARY:📊 美国 截至12月23日 美联储资产负债表 (万亿美元)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 6.8 | 预测: - | 公布: -
-UID:fx678-20261225-68717296
+UID:fx678-20261225-74769883
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -565,7 +549,7 @@ DTEND;TZID=Asia/Shanghai:20261225T053000
 LOCATION:美国
 SUMMARY:📊 美国 截至12月19日当周 外国央行持有美国国债 (亿美元)
 DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 287.67 | 预测: - | 公布: -
-UID:fx678-20261225-6a9e61ce
+UID:fx678-20261225-1d59d94d
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -581,7 +565,7 @@ DTEND;TZID=Asia/Shanghai:20261225T063000
 LOCATION:美国
 SUMMARY:📊 美国 12月23日 NYMEX铂金库存-每日更新 (百盎司)
 DESCRIPTION:📊 财经数据\n区域: 美国\n前值:  | 预测: - | 公布: -\n-- 美国 12月23日 NYMEX铂金库存变动-每日 (百盎司): 前值:  | 预测: - | 公布: -\n-- 美国 12月23日 NYMEX钯金库存-每日更新 (百盎司): 前值:  | 预测: - | 公布: -\n-- 美国 12月23日 NYMEX钯金库存变动-每日 (百盎司): 前值:  | 预测: - | 公布: -
-UID:fx678-20261225-42e8c995
+UID:fx678-20261225-3736f6dc
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -597,7 +581,7 @@ DTEND;TZID=Asia/Shanghai:20261226T063000
 LOCATION:美国
 SUMMARY:📊 美国 12月24日 NYMEX铂金库存-每日更新 (百盎司)
 DESCRIPTION:📊 财经数据\n区域: 美国\n前值:  | 预测: - | 公布: -\n-- 美国 12月24日 NYMEX铂金库存变动-每日 (百盎司): 前值:  | 预测: - | 公布: -\n-- 美国 12月24日 NYMEX钯金库存-每日更新 (百盎司): 前值:  | 预测: - | 公布: -\n-- 美国 12月24日 NYMEX钯金库存变动-每日 (百盎司): 前值:  | 预测: - | 公布: -
-UID:fx678-20261226-54d85594
+UID:fx678-20261226-5f9f6d1f
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -613,7 +597,7 @@ DTEND;TZID=Asia/Shanghai:20261228T213000
 LOCATION:美国
 SUMMARY:📊 美国 11月 商品贸易帐初值 (亿美元)
 DESCRIPTION:📊 财经数据\n区域: 美国\n前值: -1496.8 | 预测: -1456 | 公布: -
-UID:fx678-20261228-59b1bfb8
+UID:fx678-20261228-69daa19a
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -629,7 +613,7 @@ DTEND;TZID=Asia/Shanghai:20261228T213000
 LOCATION:美国
 SUMMARY:📊 美国 11月 批发库存月率初值 (%)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 1 | 预测: - | 公布: -
-UID:fx678-20261228-165a3cb5
+UID:fx678-20261228-7e81c28a
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -645,7 +629,7 @@ DTEND;TZID=Asia/Shanghai:20261228T213000
 LOCATION:美国
 SUMMARY:📊 美国 11月 零售库存季调后月率-不含汽车初值 (%)
 DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 0.6 | 预测: - | 公布: -
-UID:fx678-20261228-7d72f65e
+UID:fx678-20261228-7f5230ba
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -661,7 +645,7 @@ DTEND;TZID=Asia/Shanghai:20261228T233000
 LOCATION:美国
 SUMMARY:📊 美国 12月 达拉斯联储制造业活动指数
 DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 6.8 | 预测: - | 公布: -\n-- 美国 12月 达拉斯联储制造业产出指数: 前值: 4.4 | 预测: - | 公布: -\n-- 美国 12月 达拉斯联储制造业装船指数: 前值: 11.7 | 预测: - | 公布: -\n-- 美国 12月 达拉斯联储制造业原材料支付价格指数: 前值: 41.7 | 预测: - | 公布: -\n-- 美国 12月 达拉斯联储制成品价格指数: 前值: 29.4 | 预测: - | 公布: -\n-- 美国 12月 达拉斯联储制造业就业指数: 前值: 11.6 | 预测: - | 公布: -\n-- 美国 12月 达拉斯联储新订单指数: 前值: -1 | 预测: - | 公布: -
-UID:fx678-20261228-446afc1b
+UID:fx678-20261228-7e3ef93c
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -676,8 +660,8 @@ DTSTART;TZID=Asia/Shanghai:20261229T003000
 DTEND;TZID=Asia/Shanghai:20261229T003000
 LOCATION:美国
 SUMMARY:📊 美国 6个月期国债竞拍-总金额 (亿美元)
-DESCRIPTION:📊 财经数据\n区域: 美国\n前值:  | 预测: - | 公布: -\n-- 美国 6个月期国债竞拍-中标利率 (%): 前值:  | 预测: - | 公布: -\n-- 美国 6个月期国债竞拍-投标倍数 (亿美元): 前值:  | 预测: - | 公布: -\n-- 美国 6个月期国债竞拍-高配置百分比 (%): 前值:  | 预测: - | 公布: -
-UID:fx678-20261229-4e34932d
+DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 890.7 | 预测: - | 公布: -\n-- 美国 6个月期国债竞拍-中标利率 (%): 前值: 4.5 | 预测: - | 公布: -\n-- 美国 6个月期国债竞拍-投标倍数 (亿美元): 前值: 2.69 | 预测: - | 公布: -\n-- 美国 6个月期国债竞拍-高配置百分比 (%): 前值: 10.68 | 预测: - | 公布: -
+UID:fx678-20261229-048eea83
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -692,8 +676,8 @@ DTSTART;TZID=Asia/Shanghai:20261229T003000
 DTEND;TZID=Asia/Shanghai:20261229T003000
 LOCATION:美国
 SUMMARY:📊 美国 12月28日 3个月期国债竞拍-总金额 (亿美元)
-DESCRIPTION:📊 财经数据\n区域: 美国\n前值:  | 预测: - | 公布: -\n-- 美国 12月28日 3个月期国债竞拍-中标利率 (%): 前值:  | 预测: - | 公布: -\n-- 美国 12月28日 3个月期国债竞拍-投标倍数 (亿美元): 前值:  | 预测: - | 公布: -\n-- 美国 12月28日 3个月期国债竞拍-高配置百分比 (%): 前值:  | 预测: - | 公布: -
-UID:fx678-20261229-23f1895a
+DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 1031.92 | 预测: - | 公布: -\n-- 美国 12月28日 3个月期国债竞拍-中标利率 (%): 前值: 4.35 | 预测: - | 公布: -\n-- 美国 12月28日 3个月期国债竞拍-投标倍数 (亿美元): 前值: 2.82 | 预测: - | 公布: -\n-- 美国 12月28日 3个月期国债竞拍-高配置百分比 (%): 前值: 4 | 预测: - | 公布: -
+UID:fx678-20261229-01179ca6
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -709,7 +693,7 @@ DTEND;TZID=Asia/Shanghai:20261229T020000
 LOCATION:美国
 SUMMARY:📊 美国 12月28日 2年期国债竞拍-总金额 (亿美元)
 DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 690 | 预测: - | 公布: -\n-- 美国 12月28日 2年期国债竞拍-高收益率 (%): 前值: 4.7 | 预测: - | 公布: -\n-- 美国 12月28日 2年期国债竞拍-投标倍数 (倍): 前值: 2.65 | 预测: - | 公布: -\n-- 美国 12月28日 2年期国债竞拍-高配置百分比 (%): 前值: 74.54 | 预测: - | 公布: -
-UID:fx678-20261229-1cb52bf1
+UID:fx678-20261229-2ee6b20c
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -725,7 +709,7 @@ DTEND;TZID=Asia/Shanghai:20261229T020000
 LOCATION:美国
 SUMMARY:📊 美国 12月28日 5年期国债竞拍-总金额 (亿美元)
 DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 700 | 预测: - | 公布: -\n-- 美国 12月28日 5年期国债竞拍-高收益率 (%): 前值: 4.72 | 预测: - | 公布: -\n-- 美国 12月28日 5年期国债竞拍-投标倍数 (倍): 前值: 2.37 | 预测: - | 公布: -\n-- 美国 12月28日 5年期国债竞拍-高配置百分比 (%): 前值: 63.47 | 预测: - | 公布: -
-UID:fx678-20261229-2e54b46c
+UID:fx678-20261229-549c946b
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -741,7 +725,7 @@ DTEND;TZID=Asia/Shanghai:20261229T211500
 LOCATION:美国
 SUMMARY:📊 美国 截至12月12日当周 ADP就业周度发布变动 (万人)
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值:  | 预测: - | 公布: -
-UID:fx678-20261229-57d2e719
+UID:fx678-20261229-4465986e
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -757,7 +741,7 @@ DTEND;TZID=Asia/Shanghai:20261229T215500
 LOCATION:美国
 SUMMARY:📊 美国 截至12月21日当周 红皮书商业零售销售年率 (%)
 DESCRIPTION:📊 财经数据\n区域: 美国\n前值:  | 预测: - | 公布: -
-UID:fx678-20261229-6ad98b9c
+UID:fx678-20261229-6d0c194f
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -773,7 +757,7 @@ DTEND;TZID=Asia/Shanghai:20261229T220000
 LOCATION:美国
 SUMMARY:📊 美国 10月 FHFA房价指数月率 (%)
 DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 0 | 预测: - | 公布: -\n-- 美国 10月 FHFA房价指数年率 (%): 前值: 2.5 | 预测: - | 公布: -\n-- 美国 10月 FHFA房价指数: 前值: 444.4 | 预测: - | 公布: -
-UID:fx678-20261229-3a98e03d
+UID:fx678-20261229-4a0becba
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -788,8 +772,8 @@ DTSTART;TZID=Asia/Shanghai:20261229T220000
 DTEND;TZID=Asia/Shanghai:20261229T220000
 LOCATION:美国
 SUMMARY:📊 美国 10月 S&P/CS20座大城市未季调房价指数年率 (%)
-DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 2.6 | 预测: - | 公布: -\n-- 美国 10月 S&P/CS20座大城市季调后房价指数月率 (%): 前值: 0.1 | 预测: - | 公布: -\n-- 美国 10月 S&P/CS20座大城市未季调房价指数月率 (%): 前值: -0.5 | 预测: - | 公布: -\n-- 美国 10月 S&P/CS10座大城市未季调房价指数月率 (%): 前值: -0.51 | 预测: - | 公布: -\n-- 美国 10月 S&P/CS10座大城市未季调房价指数年率 (%): 前值: 3.5 | 预测: - | 公布: -\n-- 美国 10月 S&P/CS20座大城市未季调房价指数: 前值: 346.97 | 预测: - | 公布: -
-UID:fx678-20261229-7efef5ae
+DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 2.6 | 预测: 2.4 | 公布: -\n-- 美国 10月 S&P/CS20座大城市季调后房价指数月率 (%): 前值: 0.1 | 预测: 0.1 | 公布: -\n-- 美国 10月 S&P/CS20座大城市未季调房价指数月率 (%): 前值: -0.5 | 预测: - | 公布: -\n-- 美国 10月 S&P/CS10座大城市未季调房价指数月率 (%): 前值: -0.51 | 预测: - | 公布: -\n-- 美国 10月 S&P/CS10座大城市未季调房价指数年率 (%): 前值: 3.5 | 预测: - | 公布: -\n-- 美国 10月 S&P/CS20座大城市未季调房价指数: 前值: 346.97 | 预测: - | 公布: -
+UID:fx678-20261229-598e5d5f
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -805,7 +789,7 @@ DTEND;TZID=Asia/Shanghai:20261229T233000
 LOCATION:美国
 SUMMARY:📊 美国 12月 达拉斯联储服务业收入指数
 DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 4.5 | 预测: - | 公布: -\n-- 美国 12月 达拉斯联储德州服务展望指数: 前值: -2.1 | 预测: - | 公布: -
-UID:fx678-20261229-13723290
+UID:fx678-20261229-171987fc
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 BEGIN:VALARM
@@ -813,6 +797,102 @@ TRIGGER;RELATED=START:-PT15M
 ACTION:AUDIO
 ATTACH;VALUE=URI:Basso
 DESCRIPTION:📊 美国 12月 达拉斯联储服务业收入指数
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Shanghai:20261230T020000
+DTEND;TZID=Asia/Shanghai:20261230T020000
+LOCATION:美国
+SUMMARY:📊 美国 12月29日 7年期国债竞拍-总金额 (亿美元)
+DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 440 | 预测: - | 公布: -\n-- 美国 12月29日 7年期国债竞拍-高收益率 (%): 前值: 4.71 | 预测: - | 公布: -\n-- 美国 12月29日 7年期国债竞拍-投标倍数 (倍): 前值: 2.43 | 预测: - | 公布: -\n-- 美国 12月29日 7年期国债竞拍-高配置百分比 (%): 前值: 41.41 | 预测: - | 公布: -
+UID:fx678-20261230-189bd593
+CATEGORIES:财经数据
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT15M
+ACTION:AUDIO
+ATTACH;VALUE=URI:Basso
+DESCRIPTION:📊 美国 12月29日 7年期国债竞拍-总金额 (亿美元)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Shanghai:20261230T053000
+DTEND;TZID=Asia/Shanghai:20261230T053000
+LOCATION:美国
+SUMMARY:📊 美国 截至12月25日当周 API原油库存变动 (万桶)
+DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 API馏分油库存变动 (万桶): 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 API汽油库存变动 (万桶) ★★★: 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 API库欣原油库存变动 (万桶): 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 API每周取暖油库存 (万桶): 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 API每周原油进口 (万桶): 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 API每周成品油进口 (万桶): 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 API每周投产原油量 (万桶): 前值:  | 预测: - | 公布: -
+UID:fx678-20261230-33c46336
+CATEGORIES:财经数据
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT15M
+ACTION:AUDIO
+ATTACH;VALUE=URI:Basso
+DESCRIPTION:📊 美国 截至12月25日当周 API原油库存变动 (万桶)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Shanghai:20261230T063000
+DTEND;TZID=Asia/Shanghai:20261230T063000
+LOCATION:美国
+SUMMARY:📊 美国 12月28日 NYMEX铂金库存-每日更新 (百盎司)
+DESCRIPTION:📊 财经数据\n区域: 美国\n前值:  | 预测: - | 公布: -\n-- 美国 12月28日 NYMEX铂金库存变动-每日 (百盎司): 前值:  | 预测: - | 公布: -\n-- 美国 12月28日 NYMEX钯金库存-每日更新 (百盎司): 前值:  | 预测: - | 公布: -\n-- 美国 12月28日 NYMEX钯金库存变动-每日 (百盎司): 前值:  | 预测: - | 公布: -
+UID:fx678-20261230-7e5b62f0
+CATEGORIES:财经数据
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT15M
+ACTION:AUDIO
+ATTACH;VALUE=URI:Basso
+DESCRIPTION:📊 美国 12月28日 NYMEX铂金库存-每日更新 (百盎司)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Shanghai:20261230T200000
+DTEND;TZID=Asia/Shanghai:20261230T200000
+LOCATION:美国
+SUMMARY:📊 美国 截至12月25日当周 MBA抵押贷款申请活动指数
+DESCRIPTION:📊 财经数据\n区域: 美国\n前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 MBA抵押贷款申请活动指数周环比 (%): 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 MBA抵押贷款购买指数: 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 MBA抵押贷款再融资活动指数: 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 MBA30年期固定抵押贷款利率 (%): 前值:  | 预测: - | 公布: -
+UID:fx678-20261230-41b8d7ea
+CATEGORIES:财经数据
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT15M
+ACTION:AUDIO
+ATTACH;VALUE=URI:Basso
+DESCRIPTION:📊 美国 截至12月25日当周 MBA抵押贷款申请活动指数
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Shanghai:20261230T231000
+DTEND;TZID=Asia/Shanghai:20261230T231000
+LOCATION:美国
+SUMMARY:📊 美国 至12月25日四周 公司债市困境指数-市场整体均值 (%)
+DESCRIPTION:📊 财经数据\n区域: 美国\n前值: 25 | 预测: - | 公布: -\n-- 美国 至12月25日四周 公司债市困境指数-投资级均值 (%): 前值: 24.25 | 预测: - | 公布: -\n-- 美国 至12月25日四周 公司债市困境指数-高收益均值 (%): 前值: 18.75 | 预测: - | 公布: -
+UID:fx678-20261230-32cb885f
+CATEGORIES:财经数据
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT15M
+ACTION:AUDIO
+ATTACH;VALUE=URI:Basso
+DESCRIPTION:📊 美国 至12月25日四周 公司债市困境指数-市场整体均值 (%)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Shanghai:20261230T233000
+DTEND;TZID=Asia/Shanghai:20261230T233000
+LOCATION:美国
+SUMMARY:📊 美国 截至12月25日当周 EIA原油库存变动 (万桶)
+DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 DOE燃料乙醇库存 (万桶): 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 DOE燃料乙醇总产量 (万桶/日): 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 EIA精炼厂设备利用率 (%): 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 EIA汽油库存变动 (万桶) ★★★: 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 EIA精炼油库存变动 (万桶) ★★★: 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 DOE原油引伸需求 (万桶/日): 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 DOE汽油引伸需求 (万桶/日): 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 DOE蒸馏油引伸需求 (万桶/日): 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 EIA俄克拉荷马州-库欣原油库存 (万桶) ★★★: 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 EIA精炼厂设备利用率变动 (%): 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 EIA原油总产量 (万桶/日): 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 EIA每周原油进口变动 (万桶) ★★★: 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 EIA每周新配方汽油库存变动 (万桶): 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 EIA每周取暖油库存 (万桶): 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 EIA每周成品油进口变动 (万桶): 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 EIA每周馏分油产量变动 (万桶): 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 EIA每周投产原油量变动 (万桶): 前值:  | 预测: - | 公布: -\n-- 美国 截至12月25日当周 EIA每周汽油产量变动 (万桶): 前值:  | 预测: - | 公布: -
+UID:fx678-20261230-28f72d02
+CATEGORIES:财经数据
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT15M
+ACTION:AUDIO
+ATTACH;VALUE=URI:Basso
+DESCRIPTION:📊 美国 截至12月25日当周 EIA原油库存变动 (万桶)
 END:VALARM
 END:VEVENT
 END:VCALENDAR
